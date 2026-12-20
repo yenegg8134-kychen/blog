@@ -11,11 +11,6 @@ image:
   caption: 夫妻牽手走在鄉間小路上，路旁一株新芽剛冒出土——求子的路有人陪跑，生命才有機會萌芽。AI 生圖示意。
 ---
 
-<style>
-.article-header-caption{position:static!important;display:block;background:transparent!important;color:inherit!important;opacity:1!important;text-align:left;font-size:.8em;line-height:1.6;padding:4px 2px 0;border-radius:0}
-.prose h2#參考文獻 ~ p{font-size:.85em;line-height:1.55;margin:.45em 0}
-.prose h2#參考文獻 ~ h3{font-size:1em;margin:1em 0 .4em}
-</style>
 
 今年12/3起，韓國公務員多了一個新假別：難孕休職假（註1）。接受不孕治療的公務員不必再拿病假來請，可依治療計畫請假，1加1最長兩年。只要是接受輔助生殖或相當治療的國家與地方公務員，本人接受治療即可申請，不限性別；男性公務員接受取精等治療也在範圍內（行政安全部、人事革新處，2026b）。
 

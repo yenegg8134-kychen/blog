@@ -320,3 +320,53 @@ html.dark {
     padding-right: 1.5rem; /* 24px，原 md:px-12 48px */
   }
 }
+
+/* BLOG-LAYOUT-CSS：圖說解除疊印＋參考文獻小字緊行距（2026-12-20 元老定版，
+ * 睏睏主責確認、小味味執行；原每篇頁面內 style 站台化，之後免貼）
+ *
+ * 圖說：主題原把 .article-header-caption 絕對定位疊在圖右下（白字黑底、
+ * 靠右）。改為 static 後它回到文件流、落在圖正下方，寬度隨首圖容器
+ * （桌機 300px 文旁浮動、行動版全寬），靠左對齊含最後一行。
+ * 顏色不另定色碼：繼承頁面文字色＋ opacity 0.75 作次要文字，
+ * 亮暗主題皆隨頁面文字色走。!important 只用在覆寫主題疊印的
+ * position／background／color／opacity，其餘靠載入順序與特異性勝出。
+ *
+ * 參考文獻：以 h2#參考文獻 為界，只縮其後條目（p／li）與子標題 h3，
+ * 標題 h2 本身維持標題字級；:not(...) 排除參考文獻之後下一個 h2
+ * （如「AI 協作與查核說明」）底下的段落，正文與 AI 說明不受影響。
+ * 舊文以 <small> 包條目者，small 改繼承字級，避免 0.875rem 再縮一層
+ * 跌破可讀下限。無參考文獻標題的文章本段不命中（fail-safe）。 */
+.article-header-caption {
+  position: static !important;
+  display: block;
+  background: transparent !important;
+  color: inherit !important;
+  opacity: 0.75 !important;
+  text-align: left;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  border-radius: 0;
+}
+
+.page-body:has(.article-header) .prose[data-pagefind-body]
+  h2#參考文獻 ~ :is(p, li):not(h2#參考文獻 ~ h2 ~ :is(p, li)) {
+  font-size: 0.875rem;
+  line-height: 1.45;
+  margin-top: 0;
+  margin-bottom: 0.35em;
+}
+
+.page-body:has(.article-header) .prose[data-pagefind-body]
+  h2#參考文獻 ~ h3:not(h2#參考文獻 ~ h2 ~ h3) {
+  font-size: 0.875rem;
+  line-height: 1.45;
+  margin-top: 1em;
+  margin-bottom: 0.35em;
+}
+
+.page-body:has(.article-header) .prose[data-pagefind-body]
+  h2#參考文獻 ~ p:not(h2#參考文獻 ~ h2 ~ p) small {
+  font-size: inherit;
+}
