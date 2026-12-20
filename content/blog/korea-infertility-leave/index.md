@@ -12,7 +12,7 @@ image:
 ---
 
 <style>
-.article-header-caption{position:static!important;display:block;background:transparent!important;color:inherit!important;opacity:1!important;text-align:center;font-size:.8em;line-height:1.6;padding:4px 2px 0;border-radius:0}
+.article-header-caption{position:static!important;display:block;background:transparent!important;color:inherit!important;opacity:1!important;text-align:left;font-size:.8em;line-height:1.6;padding:4px 2px 0;border-radius:0}
 .prose h2#參考文獻 ~ p{font-size:.85em;line-height:1.55;margin:.45em 0}
 .prose h2#參考文獻 ~ h3{font-size:1em;margin:1em 0 .4em}
 </style>
