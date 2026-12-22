@@ -1,19 +1,25 @@
 <style>
-/* 瀑布流：文章卡片寬窄錯落（二欄／三欄），圖片保持原始比例 */
+/* B7 定版（2026-12-22 元老核准）：卡片等高版，grid 同列等高、封面固定比例 */
 .hb-masonry {
-  columns: 1;
-  column-gap: 1.75rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  align-items: stretch;
 }
 .hb-masonry > [role="article"] {
-  break-inside: avoid;
-  margin-bottom: 1.75rem;
-  display: inline-block;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.hb-masonry > [role="article"] > div:first-child img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
   width: 100%;
 }
 @media (min-width: 768px) {
-  .hb-masonry { columns: 2; }
+  .hb-masonry { grid-template-columns: repeat(2, 1fr); }
 }
 @media (min-width: 1200px) {
-  .hb-masonry { columns: 3; }
+  .hb-masonry { grid-template-columns: repeat(3, 1fr); }
 }
 </style>

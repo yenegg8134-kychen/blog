@@ -35,7 +35,10 @@ sections:
       text: |-
         <section class="channel-featured" aria-label="元老頻道精選">
         <h2>元老頻道</h2>
-        <p>部落格談制度，頻道用影音講人話。精選集數與部落格對照清單由頻道母卷登記維護，最新一期請見 <a href="https://www.facebook.com/profile.php?id=61597775007593" target="_blank" rel="noopener">元老頻道</a>。</p>
+        <p>部落格談制度，頻道用影音講人話。最新一期請見 <a href="https://www.facebook.com/profile.php?id=61597775007593" target="_blank" rel="noopener">元老頻道</a>。</p>
+        <ul>
+        <li><a href="https://www.facebook.com/reel/1481916454056990/" target="_blank" rel="noopener">EP03〈人走了，品質誰把關？〉影音版</a>，對照部落格文 <a href="/blog/exam-shortage-chain/">〈人走了，品質誰把關？——高普考不足額背後的人力流動鏈〉</a></li>
+        </ul>
         </section>
     design:
       columns: '1'
