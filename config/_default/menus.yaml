@@ -12,3 +12,6 @@ main:
   - name: 關於
     url: about/
     weight: 30
+  - name: 元老頻道
+    url: https://www.facebook.com/profile.php?id=61597775007593
+    weight: 40

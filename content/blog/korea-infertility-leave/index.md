@@ -5,7 +5,10 @@ aliases:
   - /blog/fertility-treatment-leave-korea-taiwan/
 authors:
   - me
-tags: [韓國，假別，政策觀察]
+tags:
+  - 韓國
+  - 假別
+  - 政策觀察
 description: 韓國公務員難孕休職12/3上路，最長兩年、原則准假；台灣的錢與假還都聚焦在孩子出生之後，生育之前的環境沒有完善制度接住。
 image:
   caption: 夫妻牽手走在鄉間小路上，路旁一株新芽剛冒出土——求子的路有人陪跑，生命才有機會萌芽。AI 生圖示意。

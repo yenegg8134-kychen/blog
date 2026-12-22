@@ -1,0 +1,10 @@
+{{/* A3 閱讀時間：正文漢字數（不含參考文獻區與圖說）/350，ceil，最小1。回傳 dict minutes chars */}}
+{{ $raw := .RawContent }}
+{{ $parts := split $raw "## 參考文獻" }}
+{{ $body := index $parts 0 }}
+{{ $body = replaceRE `(?m)^!\[.*$` "" $body }}
+{{ $body = replaceRE `(?m)^圖說：.*$` "" $body }}
+{{ $chars := len (findRE `\p{Han}` $body) }}
+{{ $mins := div (add $chars 349) 350 }}
+{{ if lt $mins 1 }}{{ $mins = 1 }}{{ end }}
+{{ return (dict "minutes" $mins "chars" $chars) }}

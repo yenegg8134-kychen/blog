@@ -24,9 +24,18 @@
   {{/* partial "page_edit" . */}}
 
   {{ partial "tags" . }}
-  {{ partial "components/page_sharer" . }}
-  {{ partial "page_author" . }}
-  {{ partial "components/next-in-series" . }}
   {{ partial "page_related" . }}
+  {{ partial "page_author" . }}
+  {{ if and (eq .Type "blog") .IsPage }}
+  <p class="channel-link-line">影音版在 <a href="https://www.facebook.com/profile.php?id=61597775007593" target="_blank" rel="noopener">元老頻道</a></p>
+  {{ $blog := where site.RegularPages "Type" "blog" }}
+  {{ $blog = sort $blog "Date" "desc" }}
+  {{ $idx := -1 }}{{ range $i, $p := $blog }}{{ if eq $p.RelPermalink $.RelPermalink }}{{ $idx = $i }}{{ end }}{{ end }}
+  <nav class="prev-next-nav" aria-label="前後文導覽">
+    {{ if and (ge $idx 0) (lt (add $idx 1) (len $blog)) }}{{ $prev := index $blog (add $idx 1) }}<a href="{{ $prev.RelPermalink }}">← 上一篇：{{ $prev.Title }}</a>{{ end }}
+    {{ if gt $idx 0 }}{{ $next := index $blog (sub $idx 1) }}<a href="{{ $next.RelPermalink }}">下一篇：{{ $next.Title }} →</a>{{ end }}
+  </nav>
+  {{ end }}
+  {{ partial "components/page_sharer" . }}
   {{ partial "comments" . }}
 </div>

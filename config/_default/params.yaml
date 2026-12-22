@@ -63,6 +63,11 @@ hugoblox:
   typography:
     # Theme pack: name from data/fonts/
     pack: "academic"
+    # B4 2026-12-22 定版：保留 Lora，移除 Source Serif 4 與 Source Code Pro，程式碼改系統等寬；中文 Noto 由 custom.css + head hook 載入
+    families:
+      heading: "Lora"
+      body: "system-sans"
+      code: "system-mono"
 
   # ────────────────────────────────────────────────────────────────────────────
   # LAYOUT
@@ -91,7 +96,7 @@ hugoblox:
     # Feature toggles
     search: true
     theme_toggle: true
-    theme_picker: true
+    theme_picker: false # A1 2026-12-22 關閉主題切換器，固定現行配色
     language_switcher: true
     # Call-to-action button
     cta:

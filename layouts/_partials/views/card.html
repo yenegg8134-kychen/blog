@@ -51,7 +51,7 @@
                  loading="lazy"
                  decoding="async"
                  {{ if eq $index 0 }}fetchpriority="high"{{ end }}
-                 alt="{{ $item.Title | plainify }} featured image">
+                 alt="〈{{ $item.Title | plainify }}〉封面圖">
           </a>
         {{ else }}
           {{ $original_image := .Fit "800x800" }}
@@ -71,7 +71,7 @@
                  loading="lazy"
                  decoding="async"
                  {{ if eq $index 0 }}fetchpriority="high"{{ end }}
-                 alt="{{ $item.Title | plainify }} featured image">
+                 alt="〈{{ $item.Title | plainify }}〉封面圖">
           </a>
         {{ end }}
       {{ else }}
@@ -110,13 +110,15 @@
 
       {{ if and $item.Params.tags (gt (len $item.Params.tags) 0) }}
       <div class="flex items-center gap-2">
-        {{ with index ($item.GetTerms "tags") 0 }}
+        {{ $controlled := site.Data.controlled_tags.tags }}
+        {{ range $item.GetTerms "tags" }}{{ if in $controlled .Page.LinkTitle }}
+        {{ with . }}
         <a href="{{ .RelPermalink }}">
           <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-primary-100 text-primary-800 dark:bg-primary-900/40 dark:text-primary-300">
             {{ .Page.LinkTitle }}
           </span>
         </a>
-        {{ end }}
+        {{ end }}{{ break }}{{ end }}{{ end }}
       </div>
       {{ end }}
 
@@ -130,7 +132,7 @@
       </h3>
 
       <p class="text-zinc-600 dark:text-zinc-400 text-base leading-relaxed line-clamp-3">
-        {{ (partial "functions/get_summary" $item) | plainify | htmlUnescape | truncate 180 }}
+        {{ (partial "functions/get_summary" $item) | plainify | htmlUnescape | truncate 80 }}
       </p>
 
       {{ with $item.Params.content_meta.prerequisites }}
@@ -159,7 +161,7 @@
             <div class="relative h-6 w-6 flex-shrink-0">
               {{ if $avatar }}
                 {{ $avatar_48 := $avatar.Process "Fill 48x48 Center webp" }}
-                <img alt="avatar" class="rounded-full object-cover" src="{{$avatar_48.RelPermalink}}" width="24" height="24" loading="lazy" decoding="async" />
+                <img alt="元老頭像" class="rounded-full object-cover" src="{{$avatar_48.RelPermalink}}" width="24" height="24" loading="lazy" decoding="async" />
               {{ else }}
                 <div class="w-6 h-6 bg-gray-100 dark:bg-gray-700 rounded-full flex items-center justify-center">
                   {{ partial "functions/get_icon" (dict "name" "hero/user" "attributes" "class=\"w-4 h-4 text-gray-500 dark:text-gray-400\"") }}
@@ -183,11 +185,8 @@
             <span class="hidden sm:inline opacity-40">•</span>
           {{ end }}
           {{ if $showReadTime }}
-            {{ $content := $item.Content | plainify }}
-            {{ $words := len (split $content " ") }}
-            {{ $readTime := div $words 200 }}
-            {{ if lt $readTime 1 }}{{ $readTime = 1 }}{{ end }}
-            <span class="hidden sm:inline whitespace-nowrap">{{ $readTime }} {{ i18n "minute_read" }}</span>
+            {{ $rt := partial "functions/reading_time.html" $item }}
+            <span class="hidden sm:inline whitespace-nowrap">閱讀約 {{ $rt.minutes }} 分鐘</span>
           {{ end }}
         </div>
 
