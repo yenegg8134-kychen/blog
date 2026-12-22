@@ -7,7 +7,9 @@ tags:
   - 任用
   - 保障
   - 美國
-
+image:
+  caption: 老宅大門左邊工匠磨刀修繕，右邊房屋卻崩塌飛散——美國一紙解僱高階文官的藥，台灣吞不得。AI 生圖示意。
+  alt_text: 日式老宅門前工匠修繕，旁邊房屋崩塌成廢墟
 ---
 
 今年 9/18，美國聯邦人事管理局（OPM, Office of Personnel Management）公布一條提案規則：被轉列為 Schedule Policy/Career（政策／職涯職系）的聯邦雇員，不再經過一年試用期，改為滿兩年才取得完整職位保障；這兩年內，機關一紙書面通知就能請人走路。這條規則正在徵求公眾意見，11/17 截止（U.S. Office of Personnel Management, 2026a）。

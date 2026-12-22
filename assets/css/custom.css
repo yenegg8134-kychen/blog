@@ -13,16 +13,18 @@
 
 @media (min-width: 768px) {
   .featured-image-wrapper {
-    float: right;
-    width: 300px;
-    max-width: 300px !important; /* 覆蓋行內 style="max-width:720px" */
+    float: none;
+    width: 100%;
+    max-width: 100% !important; /* 覆蓋行內 style="max-width:720px" */
     max-height: none !important; /* 覆蓋行內 style="max-height:240px" */
-    margin: 0 0 1.5rem 2rem; /* 覆蓋 Tailwind mt-4/mb-16：同權重，載入順序勝出 */
+    margin: 0 0 2rem 0;
   }
 
   .featured-image-wrapper img.featured-image {
     width: 100%;
     height: auto;
+    max-height: 420px;
+    object-fit: cover;
   }
 }
 
@@ -275,17 +277,17 @@ html.dark {
 @media (min-width: 1024px) {
   .page-body:has(.article-header) .prose[data-pagefind-body] {
     font-size: 1.1875rem; /* 19px */
-    line-height: 1.9;
+    line-height: 1.75;
   }
   .page-body:has(.article-header) .prose[data-pagefind-body] p {
-    margin-top: 1em;
-    margin-bottom: 1em;
+    margin-top: 0;
+    margin-bottom: 0.9em;
   }
 }
 @media (max-width: 1023.98px) {
   .page-body:has(.article-header) .prose[data-pagefind-body] {
     font-size: 1.0625rem; /* 17px */
-    line-height: 1.85;
+    line-height: 1.80;
   }
 }
 .page-body:has(.article-header) .prose[data-pagefind-body] li {
@@ -343,8 +345,8 @@ html.dark {
   color: inherit !important;
   opacity: 0.75 !important;
   text-align: left;
-  font-size: 0.875rem;
-  line-height: 1.5;
+  font-size: 0.90625rem; /* 14.5px */
+  line-height: 1.55;
   margin: 0.5rem 0 0;
   padding: 0;
   border-radius: 0;
@@ -352,16 +354,24 @@ html.dark {
 
 .page-body:has(.article-header) .prose[data-pagefind-body]
   h2#參考文獻 ~ :is(p, li):not(h2#參考文獻 ~ h2 ~ :is(p, li)) {
-  font-size: 0.875rem;
-  line-height: 1.45;
+  font-size: 0.875rem; /* 手機 14px */
+  line-height: 1.55;
   margin-top: 0;
-  margin-bottom: 0.35em;
+  margin-bottom: 0.45em;
+  padding-left: 1.5em;
+  text-indent: -1.5em;
+}
+@media (min-width: 1024px) {
+  .page-body:has(.article-header) .prose[data-pagefind-body]
+    h2#參考文獻 ~ :is(p, li):not(h2#參考文獻 ~ h2 ~ :is(p, li)) {
+    font-size: 0.84375rem; /* 桌面 13.5px */
+  }
 }
 
 .page-body:has(.article-header) .prose[data-pagefind-body]
   h2#參考文獻 ~ h3:not(h2#參考文獻 ~ h2 ~ h3) {
   font-size: 0.875rem;
-  line-height: 1.45;
+  line-height: 1.55;
   margin-top: 1em;
   margin-bottom: 0.35em;
 }
