@@ -1,0 +1,27 @@
+{{/* B1 相關文章：同受控標籤自動帶出3篇，排除清單 data/related_exclude.yaml */}}
+{{ if and (eq .Type "blog") .IsPage }}
+{{ $controlled := site.Data.controlled_tags.tags }}
+{{ $exclude := site.Data.related_exclude.exclude | default slice }}
+{{ $cur := . }}
+{{ $cands := slice }}
+{{ range where site.RegularPages "Type" "blog" }}
+  {{ if and (ne .RelPermalink $cur.RelPermalink) (not (in $exclude .File.ContentBaseName)) (not (in $exclude (path.Base .File.Dir))) }}
+    {{ $shared := 0 }}
+    {{ range .Params.tags }}{{ if and (in $controlled .) (in $cur.Params.tags .) }}{{ $shared = add $shared 1 }}{{ end }}{{ end }}
+    {{ if gt $shared 0 }}{{ $cands = $cands | append (dict "page" . "shared" $shared) }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ $cands = sort $cands "shared" "desc" }}
+{{ with first 3 $cands }}
+<section class="related-posts" aria-label="相關文章">
+  <h2>相關文章</h2>
+  <ul>
+  {{ range . }}
+    <li><a href="{{ .page.RelPermalink }}">{{ .page.Title }}</a>
+    <time datetime="{{ .page.Date.Format "2006-01-02" }}">{{ .page.Date.Format "2006年1月2日" }}</time>
+    <p>{{ .page.Summary | plainify | truncate 80 }}</p></li>
+  {{ end }}
+  </ul>
+</section>
+{{ end }}
+{{ end }}

@@ -370,3 +370,31 @@ html.dark {
   h2#參考文獻 ~ p:not(h2#參考文獻 ~ h2 ~ p) small {
   font-size: inherit;
 }
+
+/* ═══ BLOG-LAYOUT-AB-20261222（預覽分支，元老確認後上線）═══ */
+/* A9 參考文獻長 URL 斷行 */
+.page-body:has(.article-header) .prose[data-pagefind-body] a { overflow-wrap: anywhere; word-break: break-word; }
+/* A10 灰字加深一階（meta/圖說/目錄/日期）：以顏色覆寫 zinc-500 級 */
+.text-zinc-500 { color: rgb(82 82 91); }
+.dark .dark\:text-zinc-400 { color: rgb(212 212 216); }
+.article-header-caption { opacity: 0.85 !important; }
+/* A8 卡片 meta 不擠行＋最新文章上方留白收斂 */
+.hb-masonry .flex.items-center.gap-3 { row-gap: 0.25rem; }
+#posts { padding-top: 1.5rem; }
+/* B5 表格：表頭底色、斑馬紋、手機橫滑 */
+.page-body:has(.article-header) .prose[data-pagefind-body] table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.page-body:has(.article-header) .prose[data-pagefind-body] thead th { background: #f5efe6; }
+.dark .page-body:has(.article-header) .prose[data-pagefind-body] thead th { background: #292524; }
+.page-body:has(.article-header) .prose[data-pagefind-body] tbody tr:nth-child(even) { background: rgba(120,100,70,0.06); }
+/* B6 無障礙：skip link、焦點可見、點擊目標 */
+.skip-link { position: absolute; left: -9999px; top: 0; z-index: 100; background: #292524; color: #fffbf5; padding: 0.75rem 1.25rem; border-radius: 0 0 0.5rem 0; }
+.skip-link:focus { left: 0; }
+a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 3px solid #b45309; outline-offset: 2px; }
+header nav a, footer a { min-height: 44px; display: inline-flex; align-items: center; }
+.hb-masonry a span.rounded-full { min-height: 32px; display: inline-flex; align-items: center; }
+/* B7 字級階梯收斂一級（正文不動）：卡片標題/區塊標題微收 */
+.hb-masonry h3 { font-size: 1.125rem; line-height: 1.45; }
+/* B1/B2 新增區塊低調樣式 */
+.channel-featured, .related-posts, .prev-next-nav, .channel-link-line { font-size: 0.95rem; }
+.channel-featured { border-top: 1px solid rgba(128,128,128,0.3); border-bottom: 1px solid rgba(128,128,128,0.3); padding: 1rem 0; margin: 1.5rem auto; max-width: 72rem; }
+.prev-next-nav { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }

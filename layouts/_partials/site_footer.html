@@ -1,0 +1,12 @@
+{{/* A5 乙案（2026-12-22 元老裁示）：本地覆寫移除 Powered by HugoBlox 標示。
+     授權依據：Hugo Blox 為 MIT 授權（repo LICENSE.md），MIT 只要求保留版權聲明
+     與授權聲明於軟體副本，LICENSE.md 原樣保留不動；頁尾標示非授權要求。
+     保留 CC BY-NC-ND 4.0 授權與版權標示（minimal footer 內），加頻道連結與站內導覽。 */}}
+<footer class="container mx-auto flex flex-col justify-items-center text-sm leading-6 mt-24 mb-4 text-slate-700 dark:text-slate-200">
+  {{ partial "functions/get_hook" (dict "hook" "footer-start" "context" .) }}
+  {{ partial "components/footers/minimal.html" . }}
+  <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 py-2" aria-label="頁尾導覽">
+    <a href="/">首頁</a><a href="/blog/">文章</a><a href="/archive/">總覽</a><a href="/about/">關於</a>
+    <a href="https://www.facebook.com/profile.php?id=61597775007593" target="_blank" rel="noopener">元老頻道</a>
+  </nav>
+</footer>
