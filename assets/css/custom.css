@@ -410,3 +410,7 @@ header nav a, footer a { min-height: 44px; display: inline-flex; align-items: ce
 .channel-featured, .related-posts, .prev-next-nav, .channel-link-line { font-size: 0.95rem; }
 .channel-featured { border-top: 1px solid rgba(128,128,128,0.3); border-bottom: 1px solid rgba(128,128,128,0.3); padding: 1rem 0; margin: 1.5rem auto; max-width: 72rem; }
 .prev-next-nav { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
+
+/* 圖表資料來源小字（2026-12-23 元老指示） */
+.page-body:has(.article-header) .prose[data-pagefind-body] p.source-note { font-size: 0.8125rem; line-height: 1.6; color: #5b6472; margin-top: 0.35rem; }
+.dark .page-body:has(.article-header) .prose[data-pagefind-body] p.source-note { color: #a8a29e; }

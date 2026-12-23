@@ -72,7 +72,7 @@ Cappelli（2008）談二十一世紀的人才管理，第一條原則就是「�
 | 新加坡 | Fellows 短期駐點＋校友網絡 | GovTech 近市場薪資 | buy 為主，網絡維繫 |
 | 台灣 | 無專門引進計畫，零星聘僱 | 認定指引培力，無轉任通道 | 取得靠採購 buy，develop 僅及存量 |
 
-資料來源：Newhouse（2026）、U.S. Congress（2026）、Jarnecki 與 Buckley（2025）、Channel NewsAsia（2026）、人事行政總處（2025）、數位發展部（2026）。
+<p class="source-note">資料來源：Newhouse（2026）、U.S. Congress（2026）、Jarnecki 與 Buckley（2025）、Channel NewsAsia（2026）、人事行政總處（2025）、數位發展部（2026）。</p>
 
 ## 五、台灣該走的路：develop 為本，buy 為用
 
