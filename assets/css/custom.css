@@ -391,10 +391,12 @@ html.dark {
 /* A8 卡片 meta 不擠行＋最新文章上方留白收斂 */
 .hb-masonry .flex.items-center.gap-3 { row-gap: 0.25rem; }
 #posts { padding-top: 1.5rem; }
-/* B5 表格：表頭底色、斑馬紋、手機橫滑 */
-.page-body:has(.article-header) .prose[data-pagefind-body] table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
-.page-body:has(.article-header) .prose[data-pagefind-body] thead th { background: #f5efe6; }
+/* B5 表格：表頭底色、斑馬紋、手機橫滑；2026-12-23 補欄寬與格內留白（閱讀者角度驗收） */
+.page-body:has(.article-header) .prose[data-pagefind-body] table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; font-size: 0.9375rem; line-height: 1.65; }
+.page-body:has(.article-header) .prose[data-pagefind-body] thead th { background: #f5efe6; white-space: nowrap; padding: 0.55rem 0.75rem; text-align: left; }
 .dark .page-body:has(.article-header) .prose[data-pagefind-body] thead th { background: #292524; }
+.page-body:has(.article-header) .prose[data-pagefind-body] tbody td { padding: 0.55rem 0.75rem; vertical-align: top; }
+.page-body:has(.article-header) .prose[data-pagefind-body] tbody td:first-child { white-space: nowrap; font-weight: 600; }
 .page-body:has(.article-header) .prose[data-pagefind-body] tbody tr:nth-child(even) { background: rgba(120,100,70,0.06); }
 /* B6 無障礙：skip link、焦點可見、點擊目標 */
 .skip-link { position: absolute; left: -9999px; top: 0; z-index: 100; background: #292524; color: #fffbf5; padding: 0.75rem 1.25rem; border-radius: 0 0 0.5rem 0; }
