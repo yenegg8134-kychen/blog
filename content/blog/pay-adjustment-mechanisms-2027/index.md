@@ -159,101 +159,101 @@ image:
 
 ### 中文文獻
 
-人事院（2026）。本年の給与勧告のポイントと給与勧告の仕組み〔本年給與勸告重點與勸告機制〕。https://www.jinji.go.jp/content/000017812.pdf
+人事院（2026）。本年の給与勧告のポイントと給与勧告の仕組み〔本年給與勸告重點與勸告機制〕。https://www.jinji.go.jp/content/000017812.pdf（檢索日期：2026/12/23）
 
-人事革新處（2019）。공무원보수위원회 규정〔公務員報酬委員會規定，人事革新處訓令第 79 號〕。國家法令情報中心。https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000176587
+人事革新處（2019）。공무원보수위원회 규정〔公務員報酬委員會規定，人事革新處訓令第 79 號〕。國家法令情報中心。https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000176587（檢索日期：2026/12/23）
 
-人事革新處（2026a）。공무원보수규정 일부개정령안 입법예고〔公務員薪俸規定部分修正案立法預告，公告第 2026-670 號〕。https://www.mpm.go.kr/mpm/lawStat/infoLaw/lawMaking/?boardId=bbs_0000000000000040&mode=view&cntId=1317&category=&pageIdx=
+人事革新處（2026a）。공무원보수규정 일부개정령안 입법예고〔公務員薪俸規定部分修正案立法預告，公告第 2026-670 號〕。https://www.mpm.go.kr/mpm/lawStat/infoLaw/lawMaking/?boardId=bbs_0000000000000040&mode=view&cntId=1317&category=&pageIdx=（檢索日期：2026/12/23）
 
-人事革新處（2026b）。2026년 하반기 업무계획〔2026 年下半年業務計畫〕。政策簡報轉載。https://www.korea.kr/news/policyNewsView.do?newsId=148969441
+人事革新處（2026b）。2026년 하반기 업무계획〔2026 年下半年業務計畫〕。政策簡報轉載。https://www.korea.kr/news/policyNewsView.do?newsId=148969441（檢索日期：2026/12/23）
 
-人事革新處（2026c）。2025년 행정부 국가공무원 인사통계〔2025 年行政部門國家公務員人事統計〕。http://www.mpm.go.kr/board/file/bbs_0000000000000029/4282/FILE_000000100068612/bc6117790e2b2222f78cca5e826d1054.pdf
+人事革新處（2026c）。2025년 행정부 국가공무원 인사통계〔2025 年行政部門國家公務員人事統計〕。http://www.mpm.go.kr/board/file/bbs_0000000000000029/4282/FILE_000000100068612/bc6117790e2b2222f78cca5e826d1054.pdf（檢索日期：2026/12/23）
 
-人事革新處（2026d）。2026년도 국가공무원 9급 공개경쟁채용시험 응시 현황〔2026 年度國家公務員 9 級公開競爭採用考試報考現況〕。http://www.mpm.go.kr/board/file/bbs_0000000000000029/4208/FILE_000000100064673/ee87f674fbce5e9ce7b0cf0c36e8233f.pdf
+人事革新處（2026d）。2026년도 국가공무원 9급 공개경쟁채용시험 응시 현황〔2026 年度國家公務員 9 級公開競爭採用考試報考現況〕。http://www.mpm.go.kr/board/file/bbs_0000000000000029/4208/FILE_000000100064673/ee87f674fbce5e9ce7b0cf0c36e8233f.pdf（檢索日期：2026/12/23）
 
-立法院法制局（2021）。軍公教員工待遇審議委員會之組成與運作研析（議題研析 R01521）。https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=215698
+立法院法制局（2021）。軍公教員工待遇審議委員會之組成與運作研析（議題研析 R01521）。https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=215698（檢索日期：2026/12/23）
 
-立法院預算中心（2026）。行政院人事行政總處主管 116 年度單位預算評估報告。https://www.ly.gov.tw/Pages/List.aspx?nodeid=56748
+立法院預算中心（2026）。行政院人事行政總處主管 116 年度單位預算評估報告。https://www.ly.gov.tw/Pages/List.aspx?nodeid=56748（檢索日期：2026/12/23）
 
-行政安全部、人事革新處（2026）。12월 3일부터 공무원 난임휴직 시행…최대 2년까지 가능〔12 月 3 日起公務員難孕休職施行，最長 2 年〕。大韓民國政策簡報。https://www.korea.kr/news/policyNewsView.do?newsId=148976392
+行政安全部、人事革新處（2026）。12월 3일부터 공무원 난임휴직 시행…최대 2년까지 가능〔12 月 3 日起公務員難孕休職施行，最長 2 年〕。大韓民國政策簡報。https://www.korea.kr/news/policyNewsView.do?newsId=148976392（檢索日期：2026/12/23）
 
-行政院（2026）。軍公教育兒措施說明。青年日報刊載。https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=651158
+行政院（2026）。軍公教育兒措施說明。青年日報刊載。https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=651158（檢索日期：2026/12/23）
 
-行政院人事行政總處（2024）。113 年度軍公教員工待遇調整案澄清說明。https://www.dgpa.gov.tw/information?uid=427&pid=11784
+行政院人事行政總處（2024）。113 年度軍公教員工待遇調整案澄清說明。https://www.dgpa.gov.tw/information?uid=427&pid=11784（檢索日期：2026/12/23）
 
-行政院人事行政總處（2026）。116 年度軍公教員工待遇提升方案。行政院第 4010 次院會簡報。http://www.ey.gov.tw/File/54B6D2C5AF39EB0C?A=C
+行政院人事行政總處（2026）。116 年度軍公教員工待遇提升方案。行政院第 4010 次院會簡報。http://www.ey.gov.tw/File/54B6D2C5AF39EB0C?A=C（檢索日期：2026/12/23）
 
-法制處（2026）。공무원보수규정〔公務員報酬規定，總統令第 36547 號，第 28 條〕。國家法令情報中心。https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=57199
+法制處（2026）。공무원보수규정〔公務員報酬規定，總統令第 36547 號，第 28 條〕。國家法令情報中心。https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=57199（檢索日期：2026/12/23）
 
-### 英文文獻
+### 外文文獻
 
-Australian Public Service Commission. (n.d.). Enterprise bargaining process. https://www.apsc.gov.au/apsbargaining/frequently-asked-questions
+Australian Public Service Commission. (n.d.). Enterprise bargaining process. https://www.apsc.gov.au/apsbargaining/frequently-asked-questions（檢索日期：2026/12/23）
 
-Australian Public Service Commission. (2025). State of the service report 2024–25. https://www.apsc.gov.au/initiatives-and-programs/workforce-information/research-analysis-and-publications/state-service/state-service-report-2024-25/aps-workforce-size-and-location
+Australian Public Service Commission. (2025). State of the service report 2024–25. https://www.apsc.gov.au/initiatives-and-programs/workforce-information/research-analysis-and-publications/state-service/state-service-report-2024-25/aps-workforce-size-and-location（檢索日期：2026/12/23）
 
-Australian Public Service Commission. (2026a). Media release: APS bargaining pay offer. https://www.apsc.gov.au/about-us/working-commission/who-we-are/media-releases-and-statements/media-release-aps-bargaining-pay-offer
+Australian Public Service Commission. (2026a). Media release: APS bargaining pay offer. https://www.apsc.gov.au/about-us/working-commission/who-we-are/media-releases-and-statements/media-release-aps-bargaining-pay-offer（檢索日期：2026/12/23）
 
-Australian Public Service Commission. (2026b). Media release: Provisional statement of common conditions. https://www.apsc.gov.au/about-us/working-commission/who-we-are/media-releases-and-statements/media-release-provisional-statement-common-conditions
+Australian Public Service Commission. (2026b). Media release: Provisional statement of common conditions. https://www.apsc.gov.au/about-us/working-commission/who-we-are/media-releases-and-statements/media-release-provisional-statement-common-conditions（檢索日期：2026/12/23）
 
-Bundesministerium der Justiz. (2026). Bundesbeamtengesetz § 118: Beteiligung der Spitzenorganisationen [Federal Civil Service Act § 118: Participation of umbrella organisations]. https://www.gesetze-im-internet.de/bbg_2009/__118.html
+Bundesministerium der Justiz. (2026). Bundesbeamtengesetz § 118: Beteiligung der Spitzenorganisationen [Federal Civil Service Act § 118: Participation of umbrella organisations]. https://www.gesetze-im-internet.de/bbg_2009/__118.html（檢索日期：2026/12/23）
 
-Bundesministerium des Innern. (2025). Abschlagszahlungen zur Übertragung des Tarifergebnisses [Advance payments transferring the collective agreement result]. https://www.bmi.bund.de/SharedDocs/pressemitteilungen/DE/2025/09/abschlag-uebertrag-tarif.html
+Bundesministerium des Innern. (2025). Abschlagszahlungen zur Übertragung des Tarifergebnisses [Advance payments transferring the collective agreement result]. https://www.bmi.bund.de/SharedDocs/pressemitteilungen/DE/2025/09/abschlag-uebertrag-tarif.html（檢索日期：2026/12/23）
 
-Cabinet Office. (2026a). Civil Service pay remit guidance 2026 to 2027. https://www.gov.uk/government/publications/civil-service-pay-remit-guidance-2026-to-2027/civil-service-pay-remit-guidance-2026-to-2027
+Cabinet Office. (2026a). Civil Service pay remit guidance 2026 to 2027. https://www.gov.uk/government/publications/civil-service-pay-remit-guidance-2026-to-2027/civil-service-pay-remit-guidance-2026-to-2027（檢索日期：2026/12/23）
 
-Cabinet Office. (2026b). Government evidence to the Senior Salaries Review Body on the pay of the senior civil service: October 2026. https://www.gov.uk/government/publications/government-evidence-to-the-senior-salaries-review-body-on-the-pay-of-the-senior-civil-service/government-evidence-to-the-senior-salaries-review-body-on-the-pay-of-the-senior-civil-service-october-2026-html
+Cabinet Office. (2026b). Government evidence to the Senior Salaries Review Body on the pay of the senior civil service: October 2026. https://www.gov.uk/government/publications/government-evidence-to-the-senior-salaries-review-body-on-the-pay-of-the-senior-civil-service/government-evidence-to-the-senior-salaries-review-body-on-the-pay-of-the-senior-civil-service-october-2026-html（檢索日期：2026/12/23）
 
-CFDT. (2026). Indice minimum des agents publics porté à 374 en janvier 2027 [Minimum index for public servants raised to 374 in January 2027]. https://groupe-aesio-cfdt.fr/fonction-publique-625306-indice-minimum-des-agents-publics-porte-a-374-en-janvier-2027-un-traitement-qui-reste-sous-le-smic
+CFDT. (2026). Indice minimum des agents publics porté à 374 en janvier 2027 [Minimum index for public servants raised to 374 in January 2027]. https://groupe-aesio-cfdt.fr/fonction-publique-625306-indice-minimum-des-agents-publics-porte-a-374-en-janvier-2027-un-traitement-qui-reste-sous-le-smic（檢索日期：2026/12/23）
 
-CGT Fonction publique. (2026). Rendez-vous salarial de la Fonction publique du mercredi 8 juillet 2026: Le gouvernement choisit le mépris [Public service pay meeting of Wednesday, 8 July 2026: The government chooses contempt]. CGT État. https://www.cgtetat.fr/vie-des-personnels/remunerations/salaires/article/rendez-vous-salarial-de-la-fonction-publique-du-mercredi-8-juillet-2026-le
+CGT Fonction publique. (2026). Rendez-vous salarial de la Fonction publique du mercredi 8 juillet 2026: Le gouvernement choisit le mépris [Public service pay meeting of Wednesday, 8 July 2026: The government chooses contempt]. CGT État. https://www.cgtetat.fr/vie-des-personnels/remunerations/salaires/article/rendez-vous-salarial-de-la-fonction-publique-du-mercredi-8-juillet-2026-le（檢索日期：2026/12/23）
 
-Deutscher Bundestag. (2026). Bundesalimentationsgesetz: Kabinettbefassung ausstehend [Federal adequate remuneration act: Cabinet consideration pending]. Hib-Kurzmeldung. https://www.bundestag.de/presse/hib/kurzmeldungen-1245886
+Deutscher Bundestag. (2026). Bundesalimentationsgesetz: Kabinettbefassung ausstehend [Federal adequate remuneration act: Cabinet consideration pending]. Hib-Kurzmeldung. https://www.bundestag.de/presse/hib/kurzmeldungen-1245886（檢索日期：2026/12/23）
 
-Fair Work Commission. (n.d.-a). Intractable bargaining declarations. https://www.fwc.gov.au/intractable-bargaining-declarations
+Fair Work Commission. (n.d.-a). Intractable bargaining declarations. https://www.fwc.gov.au/intractable-bargaining-declarations（檢索日期：2026/12/23）
 
-Fair Work Commission. (n.d.-b). Intractable bargaining workplace determinations. https://www.fwc.gov.au/intractable-bargaining-workplace-determinations
+Fair Work Commission. (n.d.-b). Intractable bargaining workplace determinations. https://www.fwc.gov.au/intractable-bargaining-workplace-determinations（檢索日期：2026/12/23）
 
-Fonction publique. (2026). Retour sur le rendez-vous salarial de la fonction publique [Review of the public service pay meeting]. https://www.fonction-publique.gouv.fr/toutes-les-actualites/retour-sur-le-rendez-vous-salarial-de-la-fonction-publique
+Fonction publique. (2026). Retour sur le rendez-vous salarial de la fonction publique [Review of the public service pay meeting]. https://www.fonction-publique.gouv.fr/toutes-les-actualites/retour-sur-le-rendez-vous-salarial-de-la-fonction-publique（檢索日期：2026/12/23）
 
-HM Treasury. (2026). Economic evidence to the Pay Review Bodies: 2027–28 pay round. https://assets.publishing.service.gov.uk/media/6b0947e0c29db7468056c166/2027-28_HMT_Economic_Evidence.pdf
+HM Treasury. (2026). Economic evidence to the Pay Review Bodies: 2027–28 pay round. https://assets.publishing.service.gov.uk/media/6b0947e0c29db7468056c166/2027-28_HMT_Economic_Evidence.pdf（檢索日期：2026/12/23）
 
-Land Baden-Württemberg. (2026). Übertragung der Tarifeinigung auf Besoldung und Versorgung vom Landtag beschlossen [Transfer of the collective agreement settlement to pay and pensions adopted by the state parliament]. Landesamt für Besoldung und Versorgung Baden-Württemberg. https://lbv.landbw.de/-/%C3%BCbertragung-der-tarifeinigung-auf-besoldung-und-versorgung-vom-landtag-beschlossen.
+Land Baden-Württemberg. (2026). Übertragung der Tarifeinigung auf Besoldung und Versorgung vom Landtag beschlossen [Transfer of the collective agreement settlement to pay and pensions adopted by the state parliament]. Landesamt für Besoldung und Versorgung Baden-Württemberg. https://lbv.landbw.de/-/%C3%BCbertragung-der-tarifeinigung-auf-besoldung-und-versorgung-vom-landtag-beschlossen.（檢索日期：2026/12/23）
 
-National Joint Council. (n.d.). NJC constitution. https://www.njc-cnm.gc.ca/s18/s30/en
+National Joint Council. (n.d.). NJC constitution. https://www.njc-cnm.gc.ca/s18/s30/en（檢索日期：2026/12/23）
 
-National Population and Talent Division & Ministry of Social and Family Development. (2026). Enhanced childcare leave to be mandated from 2028. https://www.population.gov.sg/media-centre/enhanced-childcare-leave-to-be-mandated-from-2028/
+National Population and Talent Division & Ministry of Social and Family Development. (2026). Enhanced childcare leave to be mandated from 2028. https://www.population.gov.sg/media-centre/enhanced-childcare-leave-to-be-mandated-from-2028/（檢索日期：2026/12/23）
 
-Office of Personnel Management. (2026a). 2027 special rates for certain law enforcement personnel. https://www.opm.gov/policy-data-oversight/pay-leave/2027-special-rates-for-certain-law-enforcement-personnel
+Office of Personnel Management. (2026a). 2027 special rates for certain law enforcement personnel. https://www.opm.gov/policy-data-oversight/pay-leave/2027-special-rates-for-certain-law-enforcement-personnel（檢索日期：2026/12/23）
 
-Office of Personnel Management. (2026b). Federal benefits open season highlights for plan year 2027. https://www.opm.gov/healthcare-insurance/open-season/agency-benefits-officers/housing-for-os-materials/2026-federal-benefits-open-season-highlights-for-plan-year-2027.pdf
+Office of Personnel Management. (2026b). Federal benefits open season highlights for plan year 2027. https://www.opm.gov/healthcare-insurance/open-season/agency-benefits-officers/housing-for-os-materials/2026-federal-benefits-open-season-highlights-for-plan-year-2027.pdf（檢索日期：2026/12/23）
 
-Office of Personnel Management. (2026c). Under President Trump, OPM delivers a more accountable and effective federal workforce. https://www.opm.gov/news/news-releases/under-president-trump-opm-delivers-a-more-accountable-and-effective-federal-workforce/
+Office of Personnel Management. (2026c). Under President Trump, OPM delivers a more accountable and effective federal workforce. https://www.opm.gov/news/news-releases/under-president-trump-opm-delivers-a-more-accountable-and-effective-federal-workforce/（檢索日期：2026/12/23）
 
-Office of Personnel Management. (2026d). Report of the President’s Pay Agent on locality-based comparability payments for 2027. https://www.opm.gov/policy-data-oversight/pay-leave/pay-systems/general-schedule/pay-agent-reports/2025report.pdf
+Office of Personnel Management. (2026d). Report of the President’s Pay Agent on locality-based comparability payments for 2027. https://www.opm.gov/policy-data-oversight/pay-leave/pay-systems/general-schedule/pay-agent-reports/2025report.pdf（檢索日期：2026/12/23）
 
-Public Service Alliance of Canada. (2026). FAQ: Treasury Board bargaining. https://psacunion.ca/faq-tb-barg
+Public Service Alliance of Canada. (2026). FAQ: Treasury Board bargaining. https://psacunion.ca/faq-tb-barg（檢索日期：2026/12/23）
 
-Public Service Division. (2026). Eligible civil servants to receive salary adjustments of between 2 and 9 per cent from August 2026. NTUC. https://www.ntuc.org.sg/uportal/news/Eligible-civil-servants-to-receive-salary-adjustments-of-between-2-and-9-per-cent-from-August-2026
+Public Service Division. (2026). Eligible civil servants to receive salary adjustments of between 2 and 9 per cent from August 2026. NTUC. https://www.ntuc.org.sg/uportal/news/Eligible-civil-servants-to-receive-salary-adjustments-of-between-2-and-9-per-cent-from-August-2026（檢索日期：2026/12/23）
 
-République française. (2026). Code général de la fonction publique, articles L.221-1 à L.227-4 et R.242-1 et suivants [General civil service code]. Légifrance. https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000044416551/LEGISCTA000044421136
+République française. (2026). Code général de la fonction publique, articles L.221-1 à L.227-4 et R.242-1 et suivants [General civil service code]. Légifrance. https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000044416551/LEGISCTA000044421136（檢索日期：2026/12/23）
 
-Review Body on Senior Salaries. (2026a). About us. GOV.UK. https://www.gov.uk/government/organisations/review-body-on-senior-salaries/about
+Review Body on Senior Salaries. (2026a). About us. GOV.UK. https://www.gov.uk/government/organisations/review-body-on-senior-salaries/about（檢索日期：2026/12/23）
 
-Review Body on Senior Salaries. (2026b). Forty-eighth annual report on senior salaries (Report No. 100). https://assets.publishing.service.gov.uk/media/6a0f2a5a0a1a96d9418d2799/Senior_Salaries_Review_Body_Report_2026.pdf
+Review Body on Senior Salaries. (2026b). Forty-eighth annual report on senior salaries (Report No. 100). https://assets.publishing.service.gov.uk/media/6a0f2a5a0a1a96d9418d2799/Senior_Salaries_Review_Body_Report_2026.pdf（檢索日期：2026/12/23）
 
-Sénat. (2026). Rapport sur le projet de loi de finances pour 2027: Fonction publique [Report on the 2027 finance bill: Public service]. https://extranet.senat.fr/rap/a26-162-5/a26-162-54.html
+Sénat. (2026). Rapport sur le projet de loi de finances pour 2027: Fonction publique [Report on the 2027 finance bill: Public service]. https://extranet.senat.fr/rap/a26-162-5/a26-162-54.html（檢索日期：2026/12/23）
 
-Service-public.gouv.fr. (2026). Autorisations spéciales d'absence dans la fonction publique [Special leave authorisations in the public service]. https://www.service-public.gouv.fr/particuliers/actualites/A19016?lang=en
+Service-public.gouv.fr. (2026). Autorisations spéciales d'absence dans la fonction publique [Special leave authorisations in the public service]. https://www.service-public.gouv.fr/particuliers/actualites/A19016?lang=en（檢索日期：2026/12/23）
 
-The White House. (2026). Alternative plan for pay adjustments (House Document 119-189). https://www.govinfo.gov/content/pkg/CDOC-119hdoc189/pdf/CDOC-119hdoc189.pdf
+The White House. (2026). Alternative plan for pay adjustments (House Document 119-189). https://www.govinfo.gov/content/pkg/CDOC-119hdoc189/pdf/CDOC-119hdoc189.pdf（檢索日期：2026/12/23）
 
-Treasury Board of Canada Secretariat. (n.d.). The collective bargaining process. https://www.canada.ca/en/treasury-board-secretariat/services/collective-agreements/collective-bargaining/collective-bargaining-process.html
+Treasury Board of Canada Secretariat. (n.d.). The collective bargaining process. https://www.canada.ca/en/treasury-board-secretariat/services/collective-agreements/collective-bargaining/collective-bargaining-process.html（檢索日期：2026/12/23）
 
-Treasury Board of Canada Secretariat. (2026). Workforce reductions in the federal public service. https://www.canada.ca/en/government/publicservice/workforce/workforce-adjustment/workforce-reductions-federal-public-service.html
+Treasury Board of Canada Secretariat. (2026). Workforce reductions in the federal public service. https://www.canada.ca/en/government/publicservice/workforce/workforce-adjustment/workforce-reductions-federal-public-service.html（檢索日期：2026/12/23）
 
-ver.di. (2026a). Amtsangemessene, verfassungsgemäße Besoldung [Adequate, constitutional pay]. https://www.verdi.de/ikt/themen/beamtenpolitik/amtsangemessene-verfassungsgemaesse-besoldung
+ver.di. (2026a). Amtsangemessene, verfassungsgemäße Besoldung [Adequate, constitutional pay]. https://www.verdi.de/ikt/themen/beamtenpolitik/amtsangemessene-verfassungsgemaesse-besoldung（檢索日期：2026/12/23）
 
-ver.di. (2026b). Verfassungsgemäße Alimentation und Tarifübertragung jetzt! ver.di handelt [Constitutional maintenance and transfer of the collective agreement now! ver.di acts]. https://www.verdi.de/beamte/nachrichten/schluss-hinhaltetaktik
+ver.di. (2026b). Verfassungsgemäße Alimentation und Tarifübertragung jetzt! ver.di handelt [Constitutional maintenance and transfer of the collective agreement now! ver.di acts]. https://www.verdi.de/beamte/nachrichten/schluss-hinhaltetaktik（檢索日期：2026/12/23）
 
 [^1]: 方案形成權指調幅方案由誰提出、由誰定案的權力歸屬。市場調查只是證據，方案由行政部門、獨立機關或勞資協議形成，決定了程序成本與員工發言位置。
 
