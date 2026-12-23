@@ -97,7 +97,7 @@ Kopecký et al. (2012) 指出，當代民主國家政黨恩庇，主導動機已
 
 賴怡瑩（2025）。《政務官短期回任常任文官之法制研析》（編號 R02730）。立法院法制局。取自 [https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=249785](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=249785)
 
-### 英文文獻
+### 外文文獻
 
 Balser, J., Shimabukuro, J. O., & Schwartz, M. A. (2025). *A new civil service "Policy/Career" schedule: Issues for lawmakers* (CRS Legal Sidebar LSB11262). Congressional Research Service. [https://www.congress.gov/crs_external_products/LSB/HTML/LSB11262.web.html](https://www.congress.gov/crs_external_products/LSB/HTML/LSB11262.web.html)
 

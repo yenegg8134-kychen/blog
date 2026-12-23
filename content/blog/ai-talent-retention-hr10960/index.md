@@ -110,7 +110,7 @@ Cappelli（2008）談二十一世紀的人才管理，第一條原則就是「�
 
 數位發展部（2026）。〈公私協力打造 AI 公務人才生態系：數發部攜手人事總處發布「AI 公務人才認定指引」Beta 版〉。https://moda.gov.tw/press/press-releases/19892
 
-### 英文文獻
+### 外文文獻
 
 Cappelli, P. (2008). Talent management for the twenty-first century. Harvard Business Review, 86(3), 74–81.
 

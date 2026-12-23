@@ -64,7 +64,7 @@ image:
 
 蔡秀涓（2024，2月23日）。跨年度重複報名與錄取公務人員來自哪裡？國家人力資源論壇電子報（30）。https://ws.exam.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzEvcmVsZmlsZS8xMjE0My80ODU0My8zYjQyYjkzYS0wMTJiLTRiN2YtOTRmMy0xOWMwNTIzNDk0YTcucGRm&n=56ysMzDmnJ9f6JSh56eA5raTLS3ot6jlubTluqbph43opIfloLHlkI3oiIfpjITlj5oiIfpjITlj5blhazli5nkurrlk6Hkvoboh6rlk6roo6HvvJ8ucGRm（檢索日期：2026/12/21）
 
-### 英文文獻
+### 外文文獻
 
 Bright, L. (2008). Does public service motivation really make a difference on the job satisfaction and turnover intentions of public employees? American Review of Public Administration, 38(2), 149–166.
 

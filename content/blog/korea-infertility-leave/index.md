@@ -131,6 +131,6 @@ image:
 
 聯合新聞通訊社（2026年5月14日）。Korea sees 49,000 births from fertility treatment support in 2024, up 31%〔政府支援難孕治療出生4萬9千人，年增31%〕。首爾經濟日報。https://en.sedaily.com/society/2026/05/14/korea-sees-49000-births-from-fertility-treatment-support-in（檢索日期：2026-12-20）
 
-### 英文文獻
+### 外文文獻
 
 World Health Organization. (2023). 1 in 6 people globally affected by infertility. https://www.who.int/news/item/04-04-2023-1-in-6-people-globally-affected-by-infertility（檢索日期：2026-11-25）

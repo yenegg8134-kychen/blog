@@ -127,7 +127,7 @@ Dcard 閒聊板（2026 年 1 月 22 日）。〈有多少人知道老師育嬰�
 
 新加坡總理公署策略組（2026 年 4 月）。New Workgroup to Review Policies and Galvanise Societal Support for Marriage and Parenthood Reset. 取自 [https://www.strategygroup.gov.sg/media-centre/new-workgroup-to-review-policies-and-galvanise-societal-support-for-marriage-and-parenthood-reset/](https://www.strategygroup.gov.sg/media-centre/new-workgroup-to-review-policies-and-galvanise-societal-support-for-marriage-and-parenthood-reset/)
 
-### 英文文獻
+### 外文文獻
 
 Ministry of Social and Family Development. (2026). Family Trends Report 2026. https://www.msf.gov.sg/api/media/1ba10f3c-4298-4c3f-a76f-869007f6e35c.pdf
 
