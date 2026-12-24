@@ -6,7 +6,7 @@
 # Website name (set in params.yaml under hugoblox.branding.name)
 title: ''
 # Website URL
-baseURL: 'https://blog.kychen.de5.net/'
+baseURL: 'https://yuanlao-blog.pages.dev/'
 
 ############################
 ## LANGUAGE
