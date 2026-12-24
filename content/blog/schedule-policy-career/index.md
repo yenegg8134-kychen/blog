@@ -99,7 +99,7 @@ Congressional Research Service. (2026). *Schedule Policy/Career: 2026 final rule
 
 Project On Government Oversight. (2026). *Congress can shield whistleblowers from Schedule Policy/Career*. 檢索日期：2026/10/18，https://www.pogo.org/analyses/congress-can-shield-whistleblowers-from-schedule-policy-career
 
-U.S. Office of Personnel Management. (2026a). *Employment in the excepted service* (Federal Register Document 2026-19222). *Federal Register*, *91*(180), 59076. https://www.govinfo.gov/content/pkg/FR-2026-09-18/pdf/2026-19222.pdf
+U.S. Office of Personnel Management. (2026a). *Employment in the excepted service* (Federal Register Document 2026-19222). *Federal Register*, *91*(180), 59076. https://www.govinfo.gov/content/pkg/FR-2026-09-18/pdf/2026-19222.pdf（檢索日期：2026/12/24）
 
 U.S. Office of Personnel Management. (2026b). *Schedule Policy/Career*. 檢索日期：2026/10/18，https://www.opm.gov/policy-data-oversight/hiring-information/hiring-authorities/schedule-policycareer/
 

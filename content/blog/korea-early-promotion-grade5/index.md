@@ -104,7 +104,7 @@ image:
 
 ### 中文文獻
 
-周志豪（2026年2月21日）。鐵飯碗不再香？公務員離職率暴增4成 「年輕、高學歷居多」成隱憂。太報。https://today.line.me/tw/v3/article/nX88GNy
+周志豪（2026年2月21日）。鐵飯碗不再香？公務員離職率暴增4成 「年輕、高學歷居多」成隱憂。太報。https://today.line.me/tw/v3/article/nX88GNy（檢索日期：2026/12/24）
 
 陳敦源、李仲彬、張鎧如（2013）。公部門陞遷制度之實證研究：以正義觀點為核心的檢視。考試院委託研究（國立政治大學執行）。
 
@@ -112,19 +112,19 @@ image:
 
 Aman-Rana, S. (2025). Meritocracy in a bureaucracy. Journal of Development Economics, 176, 103521. https://doi.org/10.1016/j.jdeveco.2025.103521
 
-Bertrand, M., Burgess, R., Chawla, A., & Xu, G. (2020). The glittering prizes: Career incentives and bureaucrat performance. The Review of Economic Studies, 87(2), 626–655. https://doi.org/10.1093/restud/rdz029
+Bertrand, M., Burgess, R., Chawla, A., & Xu, G. (2020). The glittering prizes: Career incentives and bureaucrat performance. The Review of Economic Studies, 87(2), 626–655. https://doi.org/10.1093/restud/rdz029（檢索日期：2026/12/24）
 
-Colonnelli, E., Prem, M., & Teso, E. (2020). Patronage and selection in public sector organizations. American Economic Review, 110(10), 3071–3099. https://doi.org/10.1257/aer.20181491
+Colonnelli, E., Prem, M., & Teso, E. (2020). Patronage and selection in public sector organizations. American Economic Review, 110(10), 3071–3099. https://doi.org/10.1257/aer.20181491（檢索日期：2026/12/24）
 
-Dahlström, C., Lapuente, V., & Teorell, J. (2012). The merit of meritocratization: Politics, bureaucracy, and the institutional deterrents of corruption. Political Research Quarterly, 65(3), 656–668. https://doi.org/10.1177/1065912911408109
+Dahlström, C., Lapuente, V., & Teorell, J. (2012). The merit of meritocratization: Politics, bureaucracy, and the institutional deterrents of corruption. Political Research Quarterly, 65(3), 656–668. https://doi.org/10.1177/1065912911408109（檢索日期：2026/12/24）
 
-Ministry of Personnel Management. (2026a). 탁월한 성과와 역량을 인정받은 6급 공무원 96명이 5급 조기승진제로 합격한 첫 사무관이 된다 [96 Grade-6 officials recognized for outstanding performance and competency become the first to pass the Grade-5 early promotion system]. https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?boardId=bbs_0000000000000029&mode=view&cntId=4371
+Ministry of Personnel Management. (2026a). 탁월한 성과와 역량을 인정받은 6급 공무원 96명이 5급 조기승진제로 합격한 첫 사무관이 된다 [96 Grade-6 officials recognized for outstanding performance and competency become the first to pass the Grade-5 early promotion system]. https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?boardId=bbs_0000000000000029&mode=view&cntId=4371（檢索日期：2026/12/24）
 
-Ministry of Personnel Management. (2026b). "일 잘하는 공무원 빨리 승진하고, 전문가 양성한다" [Competent officials to be promoted faster; experts to be fostered] [Press release on the Enforcement Decree amendments approved by the Cabinet]. https://www.mpm.go.kr
+Ministry of Personnel Management. (2026b). "일 잘하는 공무원 빨리 승진하고, 전문가 양성한다" [Competent officials to be promoted faster; experts to be fostered] [Press release on the Enforcement Decree amendments approved by the Cabinet]. https://www.mpm.go.kr（檢索日期：2026/12/24）
 
-Rauch, J. E., & Evans, P. B. (2000). Bureaucratic structure and bureaucratic performance in developing countries. Journal of Public Economics, 75(1), 49–71. https://doi.org/10.1016/S0047-2727(99)00044-4
+Rauch, J. E., & Evans, P. B. (2000). Bureaucratic structure and bureaucratic performance in developing countries. Journal of Public Economics, 75(1), 49–71. https://doi.org/10.1016/S0047-2727(99)00044-4（檢索日期：2026/12/24）
 
-大韓民國政策簡報. (2026). 5급 조기승진 패스트트랙 첫 가동 [The Grade-5 early promotion fast track begins operation] [Briefing transcript, July 1, 2026]. Korea.kr. https://m.korea.kr/news/policyNewsView.do?newsId=156769119
+大韓民國政策簡報. (2026). 5급 조기승진 패스트트랙 첫 가동 [The Grade-5 early promotion fast track begins operation] [Briefing transcript, July 1, 2026]. Korea.kr. https://m.korea.kr/news/policyNewsView.do?newsId=156769119（檢索日期：2026/12/24）
 
 [^1]: 事務官（사무관）為韓國5級公務員之職稱；韓國公務員職級自9級（基層）至1級，5級是各部處政策起草與審議的核心層，下承實務執行、上接4級課長級管理職。
 

@@ -101,7 +101,7 @@ image:
 
 內政部戶政司（2026）。人口統計資料。取自 [https://www.ris.gov.tw/app/portal/346](https://www.ris.gov.tw/app/portal/346)（檢索日期：2026/11/18）
 
-內政部統計處（2026 年 6 月 29 日）。115年第26週內政統計通報（114年非本國籍配偶之性別比例43.5，男女差距持續縮小中）。取自 [https://www.moi.gov.tw/News_Content.aspx?n=2905&sms=10305&s=339254](https://www.moi.gov.tw/News_Content.aspx?n=2905&sms=10305&s=339254)
+內政部統計處（2026 年 6 月 29 日）。115年第26週內政統計通報（114年非本國籍配偶之性別比例43.5，男女差距持續縮小中）。取自 [https://www.moi.gov.tw/News_Content.aspx?n=2905&sms=10305&s=339254](https://www.moi.gov.tw/News_Content.aspx?n=2905&sms=10305&s=339254)（檢索日期：2026/12/24）
 
 PTT 公職版（2026 年 2 月 11 日）。[討論] 育嬰留職停薪津貼比勞工少太多［線上討論串］。PTT。取自 [https://www.ptt.cc/bbs/PublicServan/M.1770813177.A.441.html](https://www.ptt.cc/bbs/PublicServan/M.1770813177.A.441.html)（檢索日期：2026/11/22）
 
@@ -111,35 +111,35 @@ PTT 公職版（2026 年 2 月 11 日）。[討論] 育嬰留職停薪津貼比�
 
 台灣教育產業工會等九大教師工會（2026 年 11 月 18 日）。生養友善不應「一校兩制」！［Threads 貼文］。取自 [https://www.threads.com/@ktu_kta/post/Df5_gZzFKDz](https://www.threads.com/@ktu_kta/post/Df5_gZzFKDz)（檢索日期：2026/11/22）
 
-行政院（2026 年 6 月 25 日）。〈政院通過「公教人員保險法」部分條文修正草案 讓軍公教及勞工擁有一致友善育兒職場環境〉［新聞稿］。取自 [https://www.ey.gov.tw/Page/9277F759E41CCD91/74737ecf-5bb8-48af-af8c-067f9f249025](https://www.ey.gov.tw/Page/9277F759E41CCD91/74737ecf-5bb8-48af-af8c-067f9f249025)
+行政院（2026 年 6 月 25 日）。〈政院通過「公教人員保險法」部分條文修正草案 讓軍公教及勞工擁有一致友善育兒職場環境〉［新聞稿］。取自 [https://www.ey.gov.tw/Page/9277F759E41CCD91/74737ecf-5bb8-48af-af8c-067f9f249025](https://www.ey.gov.tw/Page/9277F759E41CCD91/74737ecf-5bb8-48af-af8c-067f9f249025)（檢索日期：2026/12/24）
 
 林曉雲（2025 年 6 月 20 日）。〈救生育率擬加碼育嬰留停津貼 全教總：不到最低薪資難育兒〉。自由時報。取自 [https://news.ltn.com.tw/news/life/breakingnews/5081143](https://news.ltn.com.tw/news/life/breakingnews/5081143)（檢索日期：2026/11/22）
 
-考試院（2014 年 12 月 17 日）。公務人員請假規則修正草案審查報告。取自 [https://ws.exam.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NTcvMjk5NzAvYzU2ODUzZDktYTYyYy00YmY3LTk1OTktNjJlMDU2NTBmNzViLnBkZg%3D%3D&n=NDEyMjkxNDMwMTQ0LnBkZg%3D%3D](https://ws.exam.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NTcvMjk5NzAvYzU2ODUzZDktYTYyYy00YmY3LTk1OTktNjJlMDU2NTBmNzViLnBkZg%3D%3D&n=NDEyMjkxNDMwMTQ0LnBkZg%3D%3D)
+考試院（2014 年 12 月 17 日）。公務人員請假規則修正草案審查報告。取自 [https://ws.exam.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NTcvMjk5NzAvYzU2ODUzZDktYTYyYy00YmY3LTk1OTktNjJlMDU2NTBmNzViLnBkZg%3D%3D&n=NDEyMjkxNDMwMTQ0LnBkZg%3D%3D](https://ws.exam.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NTcvMjk5NzAvYzU2ODUzZDktYTYyYy00YmY3LTk1OTktNjJlMDU2NTBmNzViLnBkZg%3D%3D&n=NDEyMjkxNDMwMTQ0LnBkZg%3D%3D)（檢索日期：2026/12/24）
 
-考試院（2026）。公務人員請假規則修正草案總說明及條文對照表（考試院公報第 45 卷第 60 期）。取自 [https://ws.exam.gov.tw/001/Upload/32/gazette/24b8e13d-5b0a-4ad7-9829-999d45cceaf8.pdf](https://ws.exam.gov.tw/001/Upload/32/gazette/24b8e13d-5b0a-4ad7-9829-999d45cceaf8.pdf)
+考試院（2026）。公務人員請假規則修正草案總說明及條文對照表（考試院公報第 45 卷第 60 期）。取自 [https://ws.exam.gov.tw/001/Upload/32/gazette/24b8e13d-5b0a-4ad7-9829-999d45cceaf8.pdf](https://ws.exam.gov.tw/001/Upload/32/gazette/24b8e13d-5b0a-4ad7-9829-999d45cceaf8.pdf)（檢索日期：2026/12/24）
 
-勞動部（2026 年 11 月 13 日）。〈立法院三讀通過《性別平等工作法》與《就業保險法》修正案 友善職場修法工程「五大突破」——產假陪產假全延長、育兒照顧到8歲、升級育兒假60日、育兒津貼6+3、企業托育租稅優惠〉［新聞稿］。取自 [https://www.mol.gov.tw/1607/1632/1633/100107/post](https://www.mol.gov.tw/1607/1632/1633/100107/post)
+勞動部（2026 年 11 月 13 日）。〈立法院三讀通過《性別平等工作法》與《就業保險法》修正案 友善職場修法工程「五大突破」——產假陪產假全延長、育兒照顧到8歲、升級育兒假60日、育兒津貼6+3、企業托育租稅優惠〉［新聞稿］。取自 [https://www.mol.gov.tw/1607/1632/1633/100107/post](https://www.mol.gov.tw/1607/1632/1633/100107/post)（檢索日期：2026/12/24）
 
 報新聞（2026 年 11 月 19 日）。〈公務員請假規則最晚12月初完成 銓敘部盼下週考試院會過〉。取自 [https://www.contentplatform.info/articles/581769/%e5%85%ac%e5%8b%99%e5%93%a1%e8%ab%8b%e5%81%87%e8%a6%8f%e5%89%87%e6%9c%80%e6%99%9a12%e6%9c%88%e5%88%9d%e5%ae%8c%e6%88%90%e3%80%80%e9%8a%93%e6%95%98%e9%83%a8%e7%9b%bc%e4%b8%8b%e9%80%b1%e8%80%83%e8%a9%a6%e9%99%a2%e6%9c%83%e9%81%8e/](https://www.contentplatform.info/articles/581769/%e5%85%ac%e5%8b%99%e5%93%a1%e8%ab%8b%e5%81%87%e8%a6%8f%e5%89%87%e6%9c%80%e6%99%9a12%e6%9c%88%e5%88%9d%e5%ae%8c%e6%88%90%e3%80%80%e9%8a%93%e6%95%98%e9%83%a8%e7%9b%bc%e4%b8%8b%e9%80%b1%e8%80%83%e8%a9%a6%e9%99%a2%e6%9c%83%e9%81%8e/)（檢索日期：2026/11/22）
 
 Dcard 閒聊板（2026 年 1 月 22 日）。〈有多少人知道老師育嬰留停六個月的八成薪可能連兩萬都不到？〉［線上討論串］。Dcard。取自 [https://www.dcard.tw/f/talk/p/260724781](https://www.dcard.tw/f/talk/p/260724781)（檢索日期：2026/11/22）
 
-新加坡總理公署策略組（2026 年 4 月）。New Workgroup to Review Policies and Galvanise Societal Support for Marriage and Parenthood Reset. 取自 [https://www.strategygroup.gov.sg/media-centre/new-workgroup-to-review-policies-and-galvanise-societal-support-for-marriage-and-parenthood-reset/](https://www.strategygroup.gov.sg/media-centre/new-workgroup-to-review-policies-and-galvanise-societal-support-for-marriage-and-parenthood-reset/)
+新加坡總理公署策略組（2026 年 4 月）。New Workgroup to Review Policies and Galvanise Societal Support for Marriage and Parenthood Reset. 取自 [https://www.strategygroup.gov.sg/media-centre/new-workgroup-to-review-policies-and-galvanise-societal-support-for-marriage-and-parenthood-reset/](https://www.strategygroup.gov.sg/media-centre/new-workgroup-to-review-policies-and-galvanise-societal-support-for-marriage-and-parenthood-reset/)（檢索日期：2026/12/24）
 
 ### 外文文獻
 
-Ministry of Social and Family Development. (2026). Family Trends Report 2026. https://www.msf.gov.sg/api/media/1ba10f3c-4298-4c3f-a76f-869007f6e35c.pdf
+Ministry of Social and Family Development. (2026). Family Trends Report 2026. https://www.msf.gov.sg/api/media/1ba10f3c-4298-4c3f-a76f-869007f6e35c.pdf（檢索日期：2026/12/24）
 
-National Population and Talent Division. (2026a). National Day Rally 2026: Factsheet on marriage and parenthood measures. Prime Minister's Office. https://file.go.gov.sg/ndr26-nptd.pdf
+National Population and Talent Division. (2026a). National Day Rally 2026: Factsheet on marriage and parenthood measures. Prime Minister's Office. https://file.go.gov.sg/ndr26-nptd.pdf（檢索日期：2026/12/24）
 
-National Population and Talent Division. (2026b). Population in Brief 2026. https://www.population.gov.sg/media-centre/population-in-brief-2026/
+National Population and Talent Division. (2026b). Population in Brief 2026. https://www.population.gov.sg/media-centre/population-in-brief-2026/（檢索日期：2026/12/24）
 
-Singapore Department of Statistics. (2026). Population Trends 2026. https://www.singstat.gov.sg/publication-resources/population-trends-2026
+Singapore Department of Statistics. (2026). Population Trends 2026. https://www.singstat.gov.sg/publication-resources/population-trends-2026（檢索日期：2026/12/24）
 
 Tan, C. (2026, November 19). Time off for caregiving should no longer be an exception, but part of normal HR policy: Indranee. The Straits Times. https://www.straitstimes.com/singapore/community/time-off-for-caregiving-should-no-longer-be-an-exception-but-part-of-normal-hr-policy-indranee（檢索日期：2026/11/22）
 
-United Nations. (2024). Demographic Yearbook 2024 (Table 22). https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2024/table22.pdf
+United Nations. (2024). Demographic Yearbook 2024 (Table 22). https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2024/table22.pdf（檢索日期：2026/12/24）
 
 [^1]: 本俸指俸給表上按職等、俸級核定的俸額，不含專業加給、主管職務加給等加給項目；公教全薪為本俸加各項加給之和。
 

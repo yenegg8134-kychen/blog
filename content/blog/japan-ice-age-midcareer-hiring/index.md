@@ -80,9 +80,9 @@ Cabinet Secretariat. (2026a). 新たな就職氷河期世代等支援プログ�
 
 Cabinet Secretariat. (2026b). 就職氷河期世代の国家公務員中途採用の方針及び国家公務員中途採用者選考試験（就職氷河期世代）の実施の依頼等について [Policy on mid-career recruitment of national public servants from the employment ice age generation]. https://www.cas.go.jp/jp/seisaku/shushoku_hyogaki_shien/pdf/20260422_saiyohoshin.pdf （檢索日期：2026/11/19）
 
-Fredman, S. (2016). Substantive equality revisited. International Journal of Constitutional Law, 14(3), 712–738. https://doi.org/10.1093/icon/mow043
+Fredman, S. (2016). Substantive equality revisited. International Journal of Constitutional Law, 14(3), 712–738. https://doi.org/10.1093/icon/mow043（檢索日期：2026/12/24）
 
-Genda, Y., Kondo, A., & Ohta, S. (2010). Long-term effects of a recession at labor market entry in Japan and the United States. Journal of Human Resources, 45(1), 157–196. https://doi.org/10.3368/jhr.45.1.157
+Genda, Y., Kondo, A., & Ohta, S. (2010). Long-term effects of a recession at labor market entry in Japan and the United States. Journal of Human Resources, 45(1), 157–196. https://doi.org/10.3368/jhr.45.1.157（檢索日期：2026/12/24）
 
 Ministry of Internal Affairs and Communications. (2026). 地方公共団体における就職氷河期世代支援に係る中途採用に関する調査の結果 [Results of the survey on mid-career recruitment to support the employment ice age generation in local governments]. https://www.soumu.go.jp/main_content/001081521.pdf （檢索日期：2026/11/19）
 

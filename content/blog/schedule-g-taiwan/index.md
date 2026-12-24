@@ -85,9 +85,9 @@ Kopecký et al. (2012) 指出，當代民主國家政黨恩庇，主導動機已
 
 ### 中文文獻
 
-丁肇九（2019 年 8 月 17 日）。監察院通過外交部「口譯哥」糾正案，但另有 11 監委提「不同意見書」。*The News Lens 關鍵評論網*。取自 [https://www.thenewslens.com/article/123591](https://www.thenewslens.com/article/123591)（2026 年 11 月 9 日檢索）
+丁肇九（2019 年 8 月 17 日）。監察院通過外交部「口譯哥」糾正案，但另有 11 監委提「不同意見書」。*The News Lens 關鍵評論網*。取自 [https://www.thenewslens.com/article/123591](https://www.thenewslens.com/article/123591)（2026 年 11 月 9 日檢索）（檢索日期：2026/12/24）
 
-黃東益、黃宗賢（2020）。〈新問題、舊矛盾？三級機關政務與常務雙軌制分析〉。《東吳政治學報》，38（2），1–54。取自 [https://scups.ppo.scu.edu.tw/upload/f202205310946175jzt01.pdf](https://scups.ppo.scu.edu.tw/upload/f202205310946175jzt01.pdf)
+黃東益、黃宗賢（2020）。〈新問題、舊矛盾？三級機關政務與常務雙軌制分析〉。《東吳政治學報》，38（2），1–54。取自 [https://scups.ppo.scu.edu.tw/upload/f202205310946175jzt01.pdf](https://scups.ppo.scu.edu.tw/upload/f202205310946175jzt01.pdf)（檢索日期：2026/12/24）
 
 監察院（2019a）。《駐美國代表處一等諮議以組長名義對外案調查報告》（108 外調 0003）。取自 [https://www.cy.gov.tw/CyBsBoxContent.aspx?s=6721](https://www.cy.gov.tw/CyBsBoxContent.aspx?s=6721)
 
@@ -95,27 +95,27 @@ Kopecký et al. (2012) 指出，當代民主國家政黨恩庇，主導動機已
 
 監察院（2025）。《政務官短期轉任常務文官再回任原政務職務案調查報告》（114 教調 0008）。取自 [https://www.cy.gov.tw/CyBsBoxContent.aspx?n=133&s=49081](https://www.cy.gov.tw/CyBsBoxContent.aspx?n=133&s=49081)
 
-賴怡瑩（2025）。《政務官短期回任常任文官之法制研析》（編號 R02730）。立法院法制局。取自 [https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=249785](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=249785)
+賴怡瑩（2025）。《政務官短期回任常任文官之法制研析》（編號 R02730）。立法院法制局。取自 [https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=249785](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=249785)（檢索日期：2026/12/24）
 
 ### 外文文獻
 
-Balser, J., Shimabukuro, J. O., & Schwartz, M. A. (2025). *A new civil service "Policy/Career" schedule: Issues for lawmakers* (CRS Legal Sidebar LSB11262). Congressional Research Service. [https://www.congress.gov/crs_external_products/LSB/HTML/LSB11262.web.html](https://www.congress.gov/crs_external_products/LSB/HTML/LSB11262.web.html)
+Balser, J., Shimabukuro, J. O., & Schwartz, M. A. (2025). *A new civil service "Policy/Career" schedule: Issues for lawmakers* (CRS Legal Sidebar LSB11262). Congressional Research Service. [https://www.congress.gov/crs_external_products/LSB/HTML/LSB11262.web.html](https://www.congress.gov/crs_external_products/LSB/HTML/LSB11262.web.html)（檢索日期：2026/12/24）
 
-Chuang, M. (2019, January 28). 疑受趙怡翔事件影響 董思齊駐韓生變. *公視新聞*. Retrieved November 9, 2026, from [https://news.pts.org.tw/article/421043](https://news.pts.org.tw/article/421043)
+Chuang, M. (2019, January 28). 疑受趙怡翔事件影響 董思齊駐韓生變. *公視新聞*. Retrieved November 9, 2026, from [https://news.pts.org.tw/article/421043](https://news.pts.org.tw/article/421043)（檢索日期：2026/12/24）
 
-Executive Office of the President. (2025). Creating Schedule G in the excepted service (Executive Order 14317). *Federal Register*, *90*, 34753–34755. [https://www.govinfo.gov/content/pkg/FR-2025-07-23/html/2025-13925.htm](https://www.govinfo.gov/content/pkg/FR-2025-07-23/html/2025-13925.htm)
+Executive Office of the President. (2025). Creating Schedule G in the excepted service (Executive Order 14317). *Federal Register*, *90*, 34753–34755. [https://www.govinfo.gov/content/pkg/FR-2025-07-23/html/2025-13925.htm](https://www.govinfo.gov/content/pkg/FR-2025-07-23/html/2025-13925.htm)（檢索日期：2026/12/24）
 
-Gallo, N., & Lewis, D. E. (2012). The consequences of presidential patronage for federal agency performance. *Journal of Public Administration Research and Theory*, *22*(2), 219–243. [https://doi.org/10.1093/jopart/mur010](https://doi.org/10.1093/jopart/mur010)
+Gallo, N., & Lewis, D. E. (2012). The consequences of presidential patronage for federal agency performance. *Journal of Public Administration Research and Theory*, *22*(2), 219–243. [https://doi.org/10.1093/jopart/mur010](https://doi.org/10.1093/jopart/mur010)（檢索日期：2026/12/24）
 
 Kopecký, P., Mair, P., & Spirova, M. (Eds.). (2012). *Party patronage and party government in European democracies*. Oxford University Press.
 
-Kupor, S. (2025, July 29). *Guidance on Executive Order Creating Schedule G in the Excepted Service* [Memorandum]. U.S. Office of Personnel Management. [https://piv.opm.gov/chcoc/transmittals/2025/OPM%20Memo%20Guidance%20on%20Executive%20Order%20Creating%20Schedule%20G%20in%20the%20Excepted%20Service%207-29-2025.pdf](https://piv.opm.gov/chcoc/transmittals/2025/OPM%20Memo%20Guidance%20on%20Executive%20Order%20Creating%20Schedule%20G%20in%20the%20Excepted%20Service%207-29-2025.pdf)
+Kupor, S. (2025, July 29). *Guidance on Executive Order Creating Schedule G in the Excepted Service* [Memorandum]. U.S. Office of Personnel Management. [https://piv.opm.gov/chcoc/transmittals/2025/OPM%20Memo%20Guidance%20on%20Executive%20Order%20Creating%20Schedule%20G%20in%20the%20Excepted%20Service%207-29-2025.pdf](https://piv.opm.gov/chcoc/transmittals/2025/OPM%20Memo%20Guidance%20on%20Executive%20Order%20Creating%20Schedule%20G%20in%20the%20Excepted%20Service%207-29-2025.pdf)（檢索日期：2026/12/24）
 
-Newhouse, S. M. (2026, October 14). Trump quietly hired political appointees under a new job classification, good government group reports. *Government Executive*. Retrieved November 9, 2026, from [https://www.govexec.com/management/2026/10/trump-hired-political-appointees-new-job-classification/416590/](https://www.govexec.com/management/2026/10/trump-hired-political-appointees-new-job-classification/416590/)
+Newhouse, S. M. (2026, October 14). Trump quietly hired political appointees under a new job classification, good government group reports. *Government Executive*. Retrieved November 9, 2026, from [https://www.govexec.com/management/2026/10/trump-hired-political-appointees-new-job-classification/416590/](https://www.govexec.com/management/2026/10/trump-hired-political-appointees-new-job-classification/416590/)（檢索日期：2026/12/24）
 
-Piper, C. (2026, October 13). *Appointments off the books: The Trump administration's quiet rollout of Schedule G*. Partnership for Public Service. Retrieved November 9, 2026, from [https://ourpublicservice.org/know-the-facts/blog/trump-administration-schedule-g-rollout-appointments?doc_id=277386](https://ourpublicservice.org/know-the-facts/blog/trump-administration-schedule-g-rollout-appointments?doc_id=277386)
+Piper, C. (2026, October 13). *Appointments off the books: The Trump administration's quiet rollout of Schedule G*. Partnership for Public Service. Retrieved November 9, 2026, from [https://ourpublicservice.org/know-the-facts/blog/trump-administration-schedule-g-rollout-appointments?doc_id=277386](https://ourpublicservice.org/know-the-facts/blog/trump-administration-schedule-g-rollout-appointments?doc_id=277386)（檢索日期：2026/12/24）
 
-U.S. Office of Personnel Management. (2026, September 18). Employment in the excepted service [Proposed rule]. *Federal Register*, *91*, 59076–59098. [https://www.federalregister.gov/documents/2026/09/18/2026-19222/employment-in-the-excepted-service](https://www.federalregister.gov/documents/2026/09/18/2026-19222/employment-in-the-excepted-service)
+U.S. Office of Personnel Management. (2026, September 18). Employment in the excepted service [Proposed rule]. *Federal Register*, *91*, 59076–59098. [https://www.federalregister.gov/documents/2026/09/18/2026-19222/employment-in-the-excepted-service](https://www.federalregister.gov/documents/2026/09/18/2026-19222/employment-in-the-excepted-service)（檢索日期：2026/12/24）
 
 ## AI 協作與查核說明
 

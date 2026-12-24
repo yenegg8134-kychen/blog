@@ -67,18 +67,18 @@ image:
 
 ### 中文文獻
 
-行政院人事行政總處（2024a）。軍公教員工待遇自114年1月1日起調整3％，自88年迄今25年來，首度連續2年調薪。https://www.dgpa.gov.tw/information?uid=2&pid=11986
+行政院人事行政總處（2024a）。軍公教員工待遇自114年1月1日起調整3％，自88年迄今25年來，首度連續2年調薪。https://www.dgpa.gov.tw/information?uid=2&pid=11986（檢索日期：2026/12/24）
 
-行政院人事行政總處（2024b）。面對公務人員離職率上升及缺額問題之改善及精進攬才、留才政策書面報告。立法院。https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2024092715/24410110210180820002.pdf
+行政院人事行政總處（2024b）。面對公務人員離職率上升及缺額問題之改善及精進攬才、留才政策書面報告。立法院。https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2024092715/24410110210180820002.pdf（檢索日期：2026/12/24）
 
-立法院預算中心（2024）。員工協助方案預算金額偏低且有機關未能有效推動，另112年度公務及軍職人員自殺辭職為近6年新高，爰允宜深入評估方案實施內容，並研議參採適用對象及條件，俾利留才攬才。https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=55648&pid=243236
+立法院預算中心（2024）。員工協助方案預算金額偏低且有機關未能有效推動，另112年度公務及軍職人員自殺辭職為近6年新高，爰允宜深入評估方案實施內容，並研議參採適用對象及條件，俾利留才攬才。https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=55648&pid=243236（檢索日期：2026/12/24）
 
-銓敘部（2026）。114年度各機關公務人員辭職概況及辭職原因說明。https://www.mocs.gov.tw/CP/187
+銓敘部（2026）。114年度各機關公務人員辭職概況及辭職原因說明。https://www.mocs.gov.tw/CP/187（檢索日期：2026/12/24）
 
 ### 外文文獻
 
 인사혁신처（2025）。2025년 주요 업무 추진 계획。https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?cntId=4011&mode=view
 
-조종오（2024）。신규임용 공무원의 퇴직 증가 문제: 보수 현실화， 유연한 공직문화 조성 등 범정부 차원의 대응 필요。국회입법조사처。https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=44217
+조종오（2024）。신규임용 공무원의 퇴직 증가 문제: 보수 현실화， 유연한 공직문화 조성 등 범정부 차원의 대응 필요。국회입법조사처。https://www.nars.go.kr/report/view.do?cmsCode=CM0043&brdSeq=44217（檢索日期：2026/12/24）
 
-人事院（2025）。人事行政諮問会議最終提言について。https://www.jinji.go.jp/kouho_houdo/kisya/2503/shimon_saishu.html
+人事院（2025）。人事行政諮問会議最終提言について。https://www.jinji.go.jp/kouho_houdo/kisya/2503/shimon_saishu.html（檢索日期：2026/12/24）

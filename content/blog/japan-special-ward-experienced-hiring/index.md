@@ -95,45 +95,45 @@ image:
 
 ## 參考文獻
 
-立法院預算中心（2025）。《中央政府聘用及約僱人力運用情形之探討》（專題研究第 114116 號，2025 年 7 月，劉宜姈）。取自 [https://www.ly.gov.tw/Pages/ashx/File.ashx?FilePath=~/File/Attach/252983/File_19857222.pdf](https://www.ly.gov.tw/Pages/ashx/File.ashx?FilePath=~/File/Attach/252983/File_19857222.pdf)
+立法院預算中心（2025）。《中央政府聘用及約僱人力運用情形之探討》（專題研究第 114116 號，2025 年 7 月，劉宜姈）。取自 [https://www.ly.gov.tw/Pages/ashx/File.ashx?FilePath=~/File/Attach/252983/File_19857222.pdf](https://www.ly.gov.tw/Pages/ashx/File.ashx?FilePath=~/File/Attach/252983/File_19857222.pdf)（檢索日期：2026/12/24）
 
 行政院（2008）。《行政院暨所屬各級機關聘用人員注意事項》（2008 年 1 月 21 日修正）。取自 [https://www.dbas.taichung.gov.tw/media/153999/463015324750.pdf](https://www.dbas.taichung.gov.tw/media/153999/463015324750.pdf)
 
-考選部（2025）。《113 年特種考試地方政府公務人員考試》（政府資料開放平臺，資料集 173009，上架 2025 年 3 月 6 日）。取自 [https://data.gov.tw/dataset/173009](https://data.gov.tw/dataset/173009)
+考選部（2025）。《113 年特種考試地方政府公務人員考試》（政府資料開放平臺，資料集 173009，上架 2025 年 3 月 6 日）。取自 [https://data.gov.tw/dataset/173009](https://data.gov.tw/dataset/173009)（檢索日期：2026/12/24）
 
-考選部（2026）。《114 年特種考試地方政府公務人員及離島地區公務人員考試》（政府資料開放平臺，資料集 177131，上架 2026 年 3 月 5 日）。取自 [https://data.gov.tw/dataset/177131](https://data.gov.tw/dataset/177131)
+考選部（2026）。《114 年特種考試地方政府公務人員及離島地區公務人員考試》（政府資料開放平臺，資料集 177131，上架 2026 年 3 月 5 日）。取自 [https://data.gov.tw/dataset/177131](https://data.gov.tw/dataset/177131)（檢索日期：2026/12/24）
 
 監察院（2021）。《調查報告 110教調0016：總員額法施行後非正式人力運用情形》。取自 [https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/59425](https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/59425)
 
-蔡良文（2008）。〈政府契約用人制度變革之研析〉。《考銓季刊》，第 53 期。取自 [https://lawdata.com.tw/File/DC/Journal/J1549/A08880053_063.pdf](https://lawdata.com.tw/File/DC/Journal/J1549/A08880053_063.pdf)
+蔡良文（2008）。〈政府契約用人制度變革之研析〉。《考銓季刊》，第 53 期。取自 [https://lawdata.com.tw/File/DC/Journal/J1549/A08880053_063.pdf](https://lawdata.com.tw/File/DC/Journal/J1549/A08880053_063.pdf)（檢索日期：2026/12/24）
 
-審計部（2025）。《113 年度中央政府總決算審核報告》（第 1 冊，第拾肆章：政府員額管理及人力運用情形）。取自 [https://auditreport.audit.gov.tw/ServerFile/GetPdf/63892683162692144367210cce82e74531a43524f2aeecf889](https://auditreport.audit.gov.tw/ServerFile/GetPdf/63892683162692144367210cce82e74531a43524f2aeecf889)
+審計部（2025）。《113 年度中央政府總決算審核報告》（第 1 冊，第拾肆章：政府員額管理及人力運用情形）。取自 [https://auditreport.audit.gov.tw/ServerFile/GetPdf/63892683162692144367210cce82e74531a43524f2aeecf889](https://auditreport.audit.gov.tw/ServerFile/GetPdf/63892683162692144367210cce82e74531a43524f2aeecf889)（檢索日期：2026/12/24）
 
-人事院（2025）。《2025 年度經驗者採用考試申込狀況》［2025 年度経験者採用試験申込状況］。取自 [https://www.jinji.go.jp/content/000012286.pdf](https://www.jinji.go.jp/content/000012286.pdf)
+人事院（2025）。《2025 年度經驗者採用考試申込狀況》［2025 年度経験者採用試験申込状況］。取自 [https://www.jinji.go.jp/content/000012286.pdf](https://www.jinji.go.jp/content/000012286.pdf)（檢索日期：2026/12/24）
 
-人事院（2026）。《人事院年次報告書：令和 7 年度業務狀況》（第 1 編第 3 部）［令和 7 年度業務状況］。取自 [https://www.jinji.go.jp/content/000010589.pdf](https://www.jinji.go.jp/content/000010589.pdf)
+人事院（2026）。《人事院年次報告書：令和 7 年度業務狀況》（第 1 編第 3 部）［令和 7 年度業務状況］。取自 [https://www.jinji.go.jp/content/000010589.pdf](https://www.jinji.go.jp/content/000010589.pdf)（檢索日期：2026/12/24）
 
-日本地方公務員法（1950）。《地方公務員法》（昭和 25 年法律第 261 號）［地方公務員法］。取自 [https://laws.e-gov.go.jp/law/325AC0000000261](https://laws.e-gov.go.jp/law/325AC0000000261)
+日本地方公務員法（1950）。《地方公務員法》（昭和 25 年法律第 261 號）［地方公務員法］。取自 [https://laws.e-gov.go.jp/law/325AC0000000261](https://laws.e-gov.go.jp/law/325AC0000000261)（檢索日期：2026/12/24）
 
-內閣府（2018）。《地方分權改革提案募集資料（通番 49：神戶市提案與總務省回答）》。取自 [https://www.cao.go.jp/bunken-suishin/kaigi/doc/teianbukai84shiryou03_2.pdf](https://www.cao.go.jp/bunken-suishin/kaigi/doc/teianbukai84shiryou03_2.pdf)
+內閣府（2018）。《地方分權改革提案募集資料（通番 49：神戶市提案與總務省回答）》。取自 [https://www.cao.go.jp/bunken-suishin/kaigi/doc/teianbukai84shiryou03_2.pdf](https://www.cao.go.jp/bunken-suishin/kaigi/doc/teianbukai84shiryou03_2.pdf)（檢索日期：2026/12/24）
 
-特別區人事委員會（1978）。《初任給、升遷及升薪等相關規則》［初任給、昇格及び昇給等に関する規則］（特別區人事委員會規則第 18 號，1978 年制定，現行條文經多次修正）。取自 [https://www.union.tokyo23city.lg.jp/reiki_jinji/reiki_honbun/w001RG00005039.html](https://www.union.tokyo23city.lg.jp/reiki_jinji/reiki_honbun/w001RG00005039.html)
+特別區人事委員會（1978）。《初任給、升遷及升薪等相關規則》［初任給、昇格及び昇給等に関する規則］（特別區人事委員會規則第 18 號，1978 年制定，現行條文經多次修正）。取自 [https://www.union.tokyo23city.lg.jp/reiki_jinji/reiki_honbun/w001RG00005039.html](https://www.union.tokyo23city.lg.jp/reiki_jinji/reiki_honbun/w001RG00005039.html)（檢索日期：2026/12/24）
 
-特別區人事委員會（2022）。《令和 5 年度特別區職員經驗者採用考試・選考：事務（ICT）區分的實施》（報道發表，2022 年 12 月 23 日）［令和 5 年度特別区職員経験者採用試験・選考における事務（ICT）区分の実施について］。取自 [https://www.union.tokyo23city.lg.jp/jinji/hodo/r4/documents/1223hodo.pdf](https://www.union.tokyo23city.lg.jp/jinji/hodo/r4/documents/1223hodo.pdf)
+特別區人事委員會（2022）。《令和 5 年度特別區職員經驗者採用考試・選考：事務（ICT）區分的實施》（報道發表，2022 年 12 月 23 日）［令和 5 年度特別区職員経験者採用試験・選考における事務（ICT）区分の実施について］。取自 [https://www.union.tokyo23city.lg.jp/jinji/hodo/r4/documents/1223hodo.pdf](https://www.union.tokyo23city.lg.jp/jinji/hodo/r4/documents/1223hodo.pdf)（檢索日期：2026/12/24）
 
-特別區人事委員會（2024）。《令和 6 年度經驗者採用考試・選考實施狀況》［令和 6 年度経験者採用試験・選考実施状況］。取自 [https://www.union.tokyo23city.lg.jp/jinji/jinjiiinkaitop/saiyoshiken/jisshijokyo/r6jisshijokyo/documents/r6keikennsha_jissijokyo.pdf](https://www.union.tokyo23city.lg.jp/jinji/jinjiiinkaitop/saiyoshiken/jisshijokyo/r6jisshijokyo/documents/r6keikennsha_jissijokyo.pdf)
+特別區人事委員會（2024）。《令和 6 年度經驗者採用考試・選考實施狀況》［令和 6 年度経験者採用試験・選考実施状況］。取自 [https://www.union.tokyo23city.lg.jp/jinji/jinjiiinkaitop/saiyoshiken/jisshijokyo/r6jisshijokyo/documents/r6keikennsha_jissijokyo.pdf](https://www.union.tokyo23city.lg.jp/jinji/jinjiiinkaitop/saiyoshiken/jisshijokyo/r6jisshijokyo/documents/r6keikennsha_jissijokyo.pdf)（檢索日期：2026/12/24）
 
 特別區人事委員會（2025）。《經驗者採用考試・選考最終錄取者數 828 名》（報道發表，2025 年 11 月 21 日）［経験者採用試験・選考最終合格者数 828 名］。取自 [https://www.union.tokyo23city.lg.jp/jinji/hodo/r7/documents/hodo_1121_1.pdf](https://www.union.tokyo23city.lg.jp/jinji/hodo/r7/documents/hodo_1121_1.pdf)
 
-特別區人事委員會（2026a）。《令和 8 年度特別區職員經驗者採用考試・甄選案內》［令和 8 年度特別区職員経験者採用試験・選考案内］。取自 [https://www.union.tokyo23city.lg.jp/jinji/jinjiiinkaitop/saiyoshiken/annai/documents/r8_keikenshaaki_annnai.pdf](https://www.union.tokyo23city.lg.jp/jinji/jinjiiinkaitop/saiyoshiken/annai/documents/r8_keikenshaaki_annnai.pdf)
+特別區人事委員會（2026a）。《令和 8 年度特別區職員經驗者採用考試・甄選案內》［令和 8 年度特別区職員経験者採用試験・選考案内］。取自 [https://www.union.tokyo23city.lg.jp/jinji/jinjiiinkaitop/saiyoshiken/annai/documents/r8_keikenshaaki_annnai.pdf](https://www.union.tokyo23city.lg.jp/jinji/jinjiiinkaitop/saiyoshiken/annai/documents/r8_keikenshaaki_annnai.pdf)（檢索日期：2026/12/24）
 
-特別區人事委員會（2026b）。《令和 8 年度經驗者採用考試・甄選實施狀況》［令和 8 年度経験者採用試験・選考実施状況］。取自 [https://www.union.tokyo23city.lg.jp/jinji/jinjiiinkaitop/saiyoshiken/jisshijokyo/documents/r8keikennsha_jissijokyo.pdf](https://www.union.tokyo23city.lg.jp/jinji/jinjiiinkaitop/saiyoshiken/jisshijokyo/documents/r8keikennsha_jissijokyo.pdf)
+特別區人事委員會（2026b）。《令和 8 年度經驗者採用考試・甄選實施狀況》［令和 8 年度経験者採用試験・選考実施状況］。取自 [https://www.union.tokyo23city.lg.jp/jinji/jinjiiinkaitop/saiyoshiken/jisshijokyo/documents/r8keikennsha_jissijokyo.pdf](https://www.union.tokyo23city.lg.jp/jinji/jinjiiinkaitop/saiyoshiken/jisshijokyo/documents/r8keikennsha_jissijokyo.pdf)（檢索日期：2026/12/24）
 
-總務省（2008）。《地方任期制職員制度相關說明》（總務省研究會資料，2008 年 7 月 18 日）［地方公共団体一般職任期付職員採用制度］。取自 [https://www.soumu.go.jp/main_sosiki/kenkyu/tanjikan_kinmu/pdf/080718_1_si9.pdf](https://www.soumu.go.jp/main_sosiki/kenkyu/tanjikan_kinmu/pdf/080718_1_si9.pdf)
+總務省（2008）。《地方任期制職員制度相關說明》（總務省研究會資料，2008 年 7 月 18 日）［地方公共団体一般職任期付職員採用制度］。取自 [https://www.soumu.go.jp/main_sosiki/kenkyu/tanjikan_kinmu/pdf/080718_1_si9.pdf](https://www.soumu.go.jp/main_sosiki/kenkyu/tanjikan_kinmu/pdf/080718_1_si9.pdf)（檢索日期：2026/12/24）
 
-總務省（2021）。《地方公務員的職員採用方法的多樣化》（總行公第 152 號，2021 年 12 月 24 日）［地方公務員の職員採用方法の多様化について］。取自 [https://www.soumu.go.jp/main_content/000785438.pdf](https://www.soumu.go.jp/main_content/000785438.pdf)
+總務省（2021）。《地方公務員的職員採用方法的多樣化》（總行公第 152 號，2021 年 12 月 24 日）［地方公務員の職員採用方法の多様化について］。取自 [https://www.soumu.go.jp/main_content/000785438.pdf](https://www.soumu.go.jp/main_content/000785438.pdf)（檢索日期：2026/12/24）
 
-總務省（2026）。《地方公共團體的勤務條件等調查：令和 6 年度結果概要（表 16、表 17）》［地方公共団体の勤務条件等に関する調査］。取自 [https://www.soumu.go.jp/main_content/001048393.pdf](https://www.soumu.go.jp/main_content/001048393.pdf)
+總務省（2026）。《地方公共團體的勤務條件等調查：令和 6 年度結果概要（表 16、表 17）》［地方公共団体の勤務条件等に関する調査］。取自 [https://www.soumu.go.jp/main_content/001048393.pdf](https://www.soumu.go.jp/main_content/001048393.pdf)（檢索日期：2026/12/24）
 
 ## AI 協作與查核說明
 

@@ -64,13 +64,13 @@ AI 防護是兩國文官共同的新議題。加拿大的工會能把它寫進�
 
 ## 參考文獻
 
-<small>Public Service Alliance of Canada. (2026a, September 1). TC bargaining: Mediation dates set for October. https://psacunion.ca/tc-bargaining-mediation-dates-set-october</small>
+<small>Public Service Alliance of Canada. (2026a, September 1). TC bargaining: Mediation dates set for October. https://psacunion.ca/tc-bargaining-mediation-dates-set-october</small>（檢索日期：2026/12/24）
 
-<small>Public Service Alliance of Canada. (2026b, October 21). PSAC announces strike votes for 120,000 federal public service workers. https://psacunion.ca/psac-announces-strike-votes-120000-federal-public</small>
+<small>Public Service Alliance of Canada. (2026b, October 21). PSAC announces strike votes for 120,000 federal public service workers. https://psacunion.ca/psac-announces-strike-votes-120000-federal-public</small>（檢索日期：2026/12/24）
 
-<small>Public Service Alliance of Canada. (2026c, October 23). TC bargaining: Show your support and solidarity as mediation ramps up. https://psacunion.ca/tc-bargaining-show-your-support-and-solidarity</small>
+<small>Public Service Alliance of Canada. (2026c, October 23). TC bargaining: Show your support and solidarity as mediation ramps up. https://psacunion.ca/tc-bargaining-show-your-support-and-solidarity</small>（檢索日期：2026/12/24）
 
-<small>Public Service Alliance of Canada. (2026d, October 27). TC bargaining: No major movement, strike votes will be critical moving forward. https://psacunion.ca/tc-bargaining-no-major-movement-strike-votes-critical</small>
+<small>Public Service Alliance of Canada. (2026d, October 27). TC bargaining: No major movement, strike votes will be critical moving forward. https://psacunion.ca/tc-bargaining-no-major-movement-strike-votes-critical</small>（檢索日期：2026/12/24）
 
 <small>Public Service Alliance of Canada. (2026e). 2026 strike vote sessions - TB. 檢索日期：2026/11/02，https://psacunion.ca/2026-strike-vote-tb</small>
 

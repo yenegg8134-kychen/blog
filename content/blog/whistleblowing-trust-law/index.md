@@ -70,11 +70,11 @@ image:
 
 ## 參考文獻
 
-- 吳欣宜（2024）。吹哨者保護法制之研究。立法院法制局專題研究報告（編號：1728）。立法院。https://www.ly.gov.tw/Pages/ashx/File.ashx?FilePath=~/File/Attach/244827/File_19840374.pdf
+- 吳欣宜（2024）。吹哨者保護法制之研究。立法院法制局專題研究報告（編號：1728）。立法院。https://www.ly.gov.tw/Pages/ashx/File.ashx?FilePath=~/File/Attach/244827/File_19840374.pdf（檢索日期：2026/12/24）
 - 楊戊龍（2025）。公益揭弊者保護法解讀、評論與風險。文官制度，17(2)，1–28。
 - 賴祥蔚（2024年9月4日）。賴祥蔚觀點：除弊案、愛臺灣 請推動《揭弊者保護法》立法。風傳媒。
-- 鏡週刊（2026）。收買調查官、讓國發基金高層當董事 揭三顧司法追殺吹哨者內幕。三立新聞網。https://www.setn.com/news/1914908
-- Taylor, J. (2018). Internal whistle-blowing in the public service: A matter of trust. Public Administration Review, 78(5), 717–726. https://doi.org/10.1111/puar.12922
-- Vandekerckhove, W., Fotaki, M., Kenny, K., & Özdemir Kaya, D. D. (2025). Signalling trustworthiness of internal whistleblowing channels: Synchronic and diachronic tensions. Organization Studies, 47(3), 391–418. https://doi.org/10.1177/01708406251317262
+- 鏡週刊（2026）。收買調查官、讓國發基金高層當董事 揭三顧司法追殺吹哨者內幕。三立新聞網。https://www.setn.com/news/1914908（檢索日期：2026/12/24）
+- Taylor, J. (2018). Internal whistle-blowing in the public service: A matter of trust. Public Administration Review, 78(5), 717–726. https://doi.org/10.1111/puar.12922（檢索日期：2026/12/24）
+- Vandekerckhove, W., Fotaki, M., Kenny, K., & Özdemir Kaya, D. D. (2025). Signalling trustworthiness of internal whistleblowing channels: Synchronic and diachronic tensions. Organization Studies, 47(3), 391–418. https://doi.org/10.1177/01708406251317262（檢索日期：2026/12/24）
 
 （本文寫作有 AI 協作，內容由元老審定。）

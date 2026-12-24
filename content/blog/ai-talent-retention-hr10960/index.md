@@ -104,32 +104,32 @@ Cappelli（2008）談二十一世紀的人才管理，第一條原則就是「�
 
 ### 中文文獻
 
-人事行政總處（2025）。〈針對 114 年 10 月 22 日媒體報導「中央政府人力崩壞、聘僱暴增、政務膨脹與酬庸橫行」，人事總處嚴正回應澄清〉。行政院人事行政總處。https://www.dgpa.gov.tw/information?uid=82&pid=12715
+人事行政總處（2025）。〈針對 114 年 10 月 22 日媒體報導「中央政府人力崩壞、聘僱暴增、政務膨脹與酬庸橫行」，人事總處嚴正回應澄清〉。行政院人事行政總處。https://www.dgpa.gov.tw/information?uid=82&pid=12715（檢索日期：2026/12/24）
 
-行政院公共工程委員會（2024）。《政府資服採購整體推動作法暨成果報告》（行政院智慧國家推動小組第 4 次會議報告案）。https://digi.nstc.gov.tw/File/F57010C6A0FB4516?A=C
+行政院公共工程委員會（2024）。《政府資服採購整體推動作法暨成果報告》（行政院智慧國家推動小組第 4 次會議報告案）。https://digi.nstc.gov.tw/File/F57010C6A0FB4516?A=C（檢索日期：2026/12/24）
 
-數位發展部（2026）。〈公私協力打造 AI 公務人才生態系：數發部攜手人事總處發布「AI 公務人才認定指引」Beta 版〉。https://moda.gov.tw/press/press-releases/19892
+數位發展部（2026）。〈公私協力打造 AI 公務人才生態系：數發部攜手人事總處發布「AI 公務人才認定指引」Beta 版〉。https://moda.gov.tw/press/press-releases/19892（檢索日期：2026/12/24）
 
 ### 外文文獻
 
 Cappelli, P. (2008). Talent management for the twenty-first century. Harvard Business Review, 86(3), 74–81.
 
-Cappelli, P., & Keller, J. R. (2014). Talent management: Conceptual approaches and practical challenges. Annual Review of Organizational Psychology and Organizational Behavior, 1, 305–331. https://doi.org/10.1146/annurev-orgpsych-031413-091314
+Cappelli, P., & Keller, J. R. (2014). Talent management: Conceptual approaches and practical challenges. Annual Review of Organizational Psychology and Organizational Behavior, 1, 305–331. https://doi.org/10.1146/annurev-orgpsych-031413-091314（檢索日期：2026/12/24）
 
-Channel NewsAsia. (2026, July 15). GovTech retrenchment: Jobs transition, layoffs. https://www.channelnewsasia.com/singapore/govtech-retrenchment-jobs-transition-layoffs-6255641
+Channel NewsAsia. (2026, July 15). GovTech retrenchment: Jobs transition, layoffs. https://www.channelnewsasia.com/singapore/govtech-retrenchment-jobs-transition-layoffs-6255641（檢索日期：2026/12/24）
 
 Cohen, W. M., & Levinthal, D. A. (1990). Absorptive capacity: A new perspective on learning and innovation. Administrative Science Quarterly, 35(1), 128–152.
 
 Global Government Forum. (2026, January 8). US government launches Tech Force to bring in digital talent. https://www.globalgovernmentforum.com/us-government-launches-tech-force-to-bring-in-digital-talent/
 
-Jarnecki, J., & Buckley, N. (2025). Recruiting and retaining civil service technologists. Centre for British Progress. https://britishprogress.org/uk-day-one/recruiting-and-retaining-civil-service-technologis
+Jarnecki, J., & Buckley, N. (2025). Recruiting and retaining civil service technologists. Centre for British Progress. https://britishprogress.org/uk-day-one/recruiting-and-retaining-civil-service-technologis（檢索日期：2026/12/24）
 
-Lepak, D. P., & Snell, S. A. (1999). The human resource architecture: Toward a theory of human capital allocation and development. Academy of Management Review, 24(1), 31–48. https://doi.org/10.5465/amr.1999.1580439
+Lepak, D. P., & Snell, S. A. (1999). The human resource architecture: Toward a theory of human capital allocation and development. Academy of Management Review, 24(1), 31–48. https://doi.org/10.5465/amr.1999.1580439（檢索日期：2026/12/24）
 
-Newhouse, S. M. (2026, November 16). Federal tech fellows would get an expedited path to permanent jobs under a new bill. Government Executive. https://www.govexec.com/technology/2026/11/federal-tech-fellows-expedited-path-permanent-jobs-new-bill/417257/
+Newhouse, S. M. (2026, November 16). Federal tech fellows would get an expedited path to permanent jobs under a new bill. Government Executive. https://www.govexec.com/technology/2026/11/federal-tech-fellows-expedited-path-permanent-jobs-new-bill/417257/（檢索日期：2026/12/24）
 
 OECD. (2026). Building an AI-ready public workforce [Policy brief]. OECD Publishing. https://www.oecd.org/en/publications/building-an-ai-ready-public-workforce_b89244c7-en/full-report.html
 
-U.S. Congress. (2026). Keep Federal Tech Talent Act, H.R. 10960, 119th Cong. https://www.govinfo.gov/content/pkg/BILLS-119hr10960ih/xhtml/BILLS-119hr10960ih.html
+U.S. Congress. (2026). Keep Federal Tech Talent Act, H.R. 10960, 119th Cong. https://www.govinfo.gov/content/pkg/BILLS-119hr10960ih/xhtml/BILLS-119hr10960ih.html（檢索日期：2026/12/24）
 
 [^1]: H.R. 為美國聯邦眾議院（House of Representatives）法案編號的字首，10960 是該法案在第 119 屆國會的編號。法案須經眾議院與參議院通過、總統簽署，才成為法律；本法案目前仍在眾議院委員會審查階段。

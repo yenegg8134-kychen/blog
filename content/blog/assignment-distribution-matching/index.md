@@ -72,7 +72,7 @@ Earnest, D. R., Allen, D. G., & Landis, R. S. (2011). Mechanisms linking realist
 
 Kristof-Brown, A. L., Zimmerman, R. D., & Johnson, E. C. (2005). Consequences of individuals' fit at work: A meta-analysis of person–job, person–organization, person–group, and person–supervisor fit. Personnel Psychology, 58(2), 281–342.
 
-Phillips, J. M. (1998). Effects of realistic job previews on multiple organizational outcomes: A meta-analysis. Academy of Management Journal, 41(6), 673–690. https://doi.org/10.5465/256964
+Phillips, J. M. (1998). Effects of realistic job previews on multiple organizational outcomes: A meta-analysis. Academy of Management Journal, 41(6), 673–690. https://doi.org/10.5465/256964（檢索日期：2026/12/24）
 
 [^1]: note 是日本的內容發布平臺，讓個人與機關發表文章、建立追蹤讀者。
 

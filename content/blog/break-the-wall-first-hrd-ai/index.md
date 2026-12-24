@@ -111,53 +111,53 @@ AI 的使用方式就是試錯：提示詞要修，初稿要改，產出要查�
 
 <small>
 
-中央通訊社（2026a）。AI公務人才認定指引試行公私協力打造人才生態系。2026 年 6 月 9 日。https://www.cna.com.tw/news/afe/202606090286.aspx
+中央通訊社（2026a）。AI公務人才認定指引試行公私協力打造人才生態系。2026 年 6 月 9 日。https://www.cna.com.tw/news/afe/202606090286.aspx（檢索日期：2026/12/24）
 
-中央通訊社（2026b）。國科會：TAIDE已進一步發展 年底前公布新模型。2026 年 10 月 27 日。https://www.cna.com.tw/news/aipl/202610270268.aspx
+中央通訊社（2026b）。國科會：TAIDE已進一步發展 年底前公布新模型。2026 年 10 月 27 日。https://www.cna.com.tw/news/aipl/202610270268.aspx（檢索日期：2026/12/24）
 
-行政院人事行政總處（2026）。行政院人事行政總處 116 年度施政計畫（草案版）。https://www.dgpa.gov.tw/informationlist?uid=98
+行政院人事行政總處（2026）。行政院人事行政總處 116 年度施政計畫（草案版）。https://www.dgpa.gov.tw/informationlist?uid=98（檢索日期：2026/12/24）
 
 林文斌（2025）。科技焦慮影響組織領導與人工智慧接受之因果模式分析——以連江縣公部門為例。銘傳大學公共事務與行政管理學系碩士論文。
 
-林民偉（2026）。為人工智慧歡呼三聲？探討台灣公務員對採用生成式 AI 的看法與態度。國立政治大學公共行政學系博士論文。https://thesis.lib.nccu.edu.tw/thesis/detail/8d1e4c70b5380b6496e6603681dbf692/
+林民偉（2026）。為人工智慧歡呼三聲？探討台灣公務員對採用生成式 AI 的看法與態度。國立政治大學公共行政學系博士論文。https://thesis.lib.nccu.edu.tw/thesis/detail/8d1e4c70b5380b6496e6603681dbf692/（檢索日期：2026/12/24）
 
 國家發展委員會（2025）。AI 新十大建設，打造全民智慧新生活。https://www.ndc.gov.tw/nc_14813_39387
 
-Adaptavist Group (2025). AI anxiety drives workers to hoard knowledge to protect jobs. https://www.theadaptavistgroup.com/company/press/ai-anxiety-drives-workers-to-hoard-skills-and-knowledge-to-protect-jobs-adaptavist-report-reveals
+Adaptavist Group (2025). AI anxiety drives workers to hoard knowledge to protect jobs. https://www.theadaptavistgroup.com/company/press/ai-anxiety-drives-workers-to-hoard-skills-and-knowledge-to-protect-jobs-adaptavist-report-reveals（檢索日期：2026/12/24）
 
-Alon-Barkat, S., & Busuioc, M. (2023). Human–AI interactions in public sector decision making: "Automation Bias" and "Selective Adherence" to algorithmic advice. Journal of Public Administration Research and Theory, 33(1), 153–169. https://doi.org/10.1093/jopart/muac007
+Alon-Barkat, S., & Busuioc, M. (2023). Human–AI interactions in public sector decision making: "Automation Bias" and "Selective Adherence" to algorithmic advice. Journal of Public Administration Research and Theory, 33(1), 153–169. https://doi.org/10.1093/jopart/muac007（檢索日期：2026/12/24）
 
-Bright, J., Enock, F., Esnaashari, S., Francis, J., Hashem, Y., & Morgan, D. (2025). Generative AI is already widespread in the public sector: Evidence from a survey of UK public sector professionals. Digital Government: Research and Practice, 6(1), 1-13. https://doi.org/10.1145/3700140
+Bright, J., Enock, F., Esnaashari, S., Francis, J., Hashem, Y., & Morgan, D. (2025). Generative AI is already widespread in the public sector: Evidence from a survey of UK public sector professionals. Digital Government: Research and Practice, 6(1), 1-13. https://doi.org/10.1145/3700140（檢索日期：2026/12/24）
 
-Cabinet Office. (2026a). Minister launches new campus for National School of Government. GOV.UK. https://www.gov.uk/government/news/minister-launches-new-campus-for-national-school-of-government
+Cabinet Office. (2026a). Minister launches new campus for National School of Government. GOV.UK. https://www.gov.uk/government/news/minister-launches-new-campus-for-national-school-of-government（檢索日期：2026/12/24）
 
-Cabinet Office. (2026b). National School Evidence Centre strategy summary. GOV.UK. https://www.gov.uk/government/publications/national-school-evidence-centre-strategy-summary
+Cabinet Office. (2026b). National School Evidence Centre strategy summary. GOV.UK. https://www.gov.uk/government/publications/national-school-evidence-centre-strategy-summary（檢索日期：2026/12/24）
 
-Davis, F. D. (1989). Perceived usefulness, perceived ease of use, and user acceptance of information technology. MIS Quarterly, 13(3), 319-340. https://doi.org/10.2307/249008
+Davis, F. D. (1989). Perceived usefulness, perceived ease of use, and user acceptance of information technology. MIS Quarterly, 13(3), 319-340. https://doi.org/10.2307/249008（檢索日期：2026/12/24）
 
-DeLone, W. H., & McLean, E. R. (2003). The DeLone and McLean model of information systems success: A ten-year update. Journal of Management Information Systems, 19(4), 9-30. https://doi.org/10.1080/07421222.2003.11045748
+DeLone, W. H., & McLean, E. R. (2003). The DeLone and McLean model of information systems success: A ten-year update. Journal of Management Information Systems, 19(4), 9-30. https://doi.org/10.1080/07421222.2003.11045748（檢索日期：2026/12/24）
 
-Dietvorst, B. J., Simmons, J. P., & Massey, C. (2015). Algorithm aversion: People erroneously avoid algorithms after seeing them err. Journal of Experimental Psychology: General, 144(1), 114-126. https://doi.org/10.1037/xge0000033
+Dietvorst, B. J., Simmons, J. P., & Massey, C. (2015). Algorithm aversion: People erroneously avoid algorithms after seeing them err. Journal of Experimental Psychology: General, 144(1), 114-126. https://doi.org/10.1037/xge0000033（檢索日期：2026/12/24）
 
-Digital Agency. (2026). ガバメントAI 源内 ガバナンス・セキュリティ・セーフティに関する基準（第 1 版）. https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b033337d-dad1-4493-9316-d929597e4667/9bbaf559/20261020_policies_genai_guideline_02.pdf
+Digital Agency. (2026). ガバメントAI 源内 ガバナンス・セキュリティ・セーフティに関する基準（第 1 版）. https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/b033337d-dad1-4493-9316-d929597e4667/9bbaf559/20261020_policies_genai_guideline_02.pdf（檢索日期：2026/12/24）
 
-Edmondson, A. (1999). Psychological safety and learning behavior in work teams. Administrative Science Quarterly, 44(2), 350-383. https://doi.org/10.2307/2666999
+Edmondson, A. (1999). Psychological safety and learning behavior in work teams. Administrative Science Quarterly, 44(2), 350-383. https://doi.org/10.2307/2666999（檢索日期：2026/12/24）
 
-HM Treasury. (2026). Budget 2026. GOV.UK. https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html
+HM Treasury. (2026). Budget 2026. GOV.UK. https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html（檢索日期：2026/12/24）
 
-Kim, R., & Kim, S. (2026). Perception types of division-level public managers toward AI adoption in public administration: Exploring the preconditions and priorities of AI adoption through Q methodology. Informatization Policy, 33(3), 35-55. https://doi.org/10.22693/NIAIP.2026.33.3.035
+Kim, R., & Kim, S. (2026). Perception types of division-level public managers toward AI adoption in public administration: Exploring the preconditions and priorities of AI adoption through Q methodology. Informatization Policy, 33(3), 35-55. https://doi.org/10.22693/NIAIP.2026.33.3.035（檢索日期：2026/12/24）
 
 Long, D., & Magerko, B. (2020). What is AI literacy? Competencies and design considerations. Computers in Human Behavior, 114, 106803.
 
-Ministry of Digital Development and Information. (2025). MDDI's response to PQ on progress of adopting AI tools within public service. https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-progress-of-adopting-ai-tools-within-public-service/
+Ministry of Digital Development and Information. (2025). MDDI's response to PQ on progress of adopting AI tools within public service. https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-progress-of-adopting-ai-tools-within-public-service/（檢索日期：2026/12/24）
 
-National School of Government and Public Services. (n.d.). Official site. https://www.nationalschool.gov.uk
+National School of Government and Public Services. (n.d.). Official site. https://www.nationalschool.gov.uk（檢索日期：2026/12/24）
 
-Re:State. (2026). The Alternative People Survey 2026. https://re-state.co.uk/wp-content/uploads/2026/10/The-Alternative-People-Survey.pdf
+Re:State. (2026). The Alternative People Survey 2026. https://re-state.co.uk/wp-content/uploads/2026/10/The-Alternative-People-Survey.pdf（檢索日期：2026/12/24）
 
-Venkatesh, V., Morris, M. G., Davis, G. B., & Davis, F. D. (2003). User acceptance of information technology: Toward a unified view. MIS Quarterly, 27(3), 425-478. https://doi.org/10.2307/30036540
+Venkatesh, V., Morris, M. G., Davis, G. B., & Davis, F. D. (2003). User acceptance of information technology: Toward a unified view. MIS Quarterly, 27(3), 425-478. https://doi.org/10.2307/30036540（檢索日期：2026/12/24）
 
-Yang, J., Shan, H., Lee, J.-N., & Li, Z. (2026). How is generative AI use associated with employee creative behavior? Uncovering capability- and risk-based psychological pathways. Behavioral Sciences, 16(7), 1254. http://www.mdpi.com/2076-328X/16/7/1254
+Yang, J., Shan, H., Lee, J.-N., & Li, Z. (2026). How is generative AI use associated with employee creative behavior? Uncovering capability- and risk-based psychological pathways. Behavioral Sciences, 16(7), 1254. http://www.mdpi.com/2076-328X/16/7/1254（檢索日期：2026/12/24）
 
 </small>
 ## AI 協作與查核說明
