@@ -67,50 +67,50 @@ image:
 
 看不到的差距，無從檢視，也無從改善。機關規模與業務性質差異很大，比較時如何分組才公平？差距公布後未縮小時，後續機制如何接上？這些問題在試辦中累積經驗、逐項決定。
 
-# 參考文獻
+## 參考文獻
 
-## 中文文獻
+### 中文文獻
 
-行政院（2020）。各部會性別平等專案小組運作原則（2020 年 12 月 15 日修正）。https://www.oac.gov.tw/filedownload?file=law/202210311037330.pdf&filedisplay=%E5%90%84%E9%83%A8%E6%9C%83%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84%E9%81%8B%E4%BD%9C%E5%8E%9F%E5%89%87+%282%29.pdf&flag=doc&dataserno=201908210005
+行政院（2020）。各部會性別平等專案小組運作原則（2020 年 12 月 15 日修正）。https://www.oac.gov.tw/filedownload?file=law/202210311037330.pdf&filedisplay=%E5%90%84%E9%83%A8%E6%9C%83%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E5%B0%88%E6%A1%88%E5%B0%8F%E7%B5%84%E9%81%8B%E4%BD%9C%E5%8E%9F%E5%89%87+%282%29.pdf&flag=doc&dataserno=201908210005（檢索日期：2026/12/31）
 
-行政院（2024）。修正「行政院及所屬各機關學校臨時人員進用及運用要點」，名稱並修正為「行政院及所屬各機關學校約用人員進用及運用要點」（院授人組字第 11320000341 號函）。https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202401/4aa85f1a-60e0-437c-8d32-04e02cb11a24.pdf&nfix=&name=%e8%a1%8c%e6%94%bf%e9%99%a2113%e5%b9%b41%e6%9c%8830%e6%97%a5%e5%87%bd.pdf
+行政院（2024）。修正「行政院及所屬各機關學校臨時人員進用及運用要點」，名稱並修正為「行政院及所屬各機關學校約用人員進用及運用要點」（院授人組字第 11320000341 號函）。https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202401/4aa85f1a-60e0-437c-8d32-04e02cb11a24.pdf&nfix=&name=%e8%a1%8c%e6%94%bf%e9%99%a2113%e5%b9%b41%e6%9c%8830%e6%97%a5%e5%87%bd.pdf（檢索日期：2026/12/31）
 
-行政院（2025）。行政院所屬各部會性別平等推動計畫（115 至 118 年）編審及推動作業注意事項。https://gec.ey.gov.tw/File/9BC9E3164CDAB90C/1c5996f3-8ee5-4b8f-a7e9-45e84dbe4bb2?A=C
+行政院（2025）。行政院所屬各部會性別平等推動計畫（115 至 118 年）編審及推動作業注意事項。https://gec.ey.gov.tw/File/9BC9E3164CDAB90C/1c5996f3-8ee5-4b8f-a7e9-45e84dbe4bb2?A=C（檢索日期：2026/12/31）
 
-行政院（2026a）。工友管理要點（2026 年 12 月 4 日修正）。https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202612/3c49bfbf-39e2-48e6-b806-32793fb5d801.pdf&nfix=&name=%e8%a1%8c%e6%94%bf%e9%99%a2115%e5%b9%b412%e6%9c%884%e6%97%a5%e5%87%bd.pdf
+行政院（2026a）。工友管理要點（2026 年 12 月 4 日修正）。https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202612/3c49bfbf-39e2-48e6-b806-32793fb5d801.pdf&nfix=&name=%e8%a1%8c%e6%94%bf%e9%99%a2115%e5%b9%b412%e6%9c%884%e6%97%a5%e5%87%bd.pdf（檢索日期：2026/12/31）
 
-行政院（2026b）。行政院性別平等會設置要點（2026 年 11 月 4 日修正）。https://gec.ey.gov.tw/File/7588DD74FB150E92?A=C
+行政院（2026b）。行政院性別平等會設置要點（2026 年 11 月 4 日修正）。https://gec.ey.gov.tw/File/7588DD74FB150E92?A=C（檢索日期：2026/12/31）
 
 行政院人事行政總處（2026）。性別統計專區（聘僱人員性別比率資料截止 2026 年 10 月 31 日）。https://www.dgpa.gov.tw/mp/informationlist?uid=156&mid=153（檢索日期：2026/12/31）
 
 行政院性別平等處（2015）。重要性別統計資料庫（2015 年 3 月正式啟用）。https://www.gender.ey.gov.tw/gecdb/Stat_Statistics_Info.aspx（檢索日期：2026/12/31）
 
-行政院性別平等處（2022）。各縣市政府推動性別主流化參考手冊。https://gec.ey.gov.tw/File/102BFCE11FFF70E0?A=C
+行政院性別平等處（2022）。各縣市政府推動性別主流化參考手冊。https://gec.ey.gov.tw/File/102BFCE11FFF70E0?A=C（檢索日期：2026/12/31）
 
-行政院性別平等處（2026）。2026 年性別圖像。https://gec.ey.gov.tw/Page/8996A23EDB9871BE
+行政院性別平等處（2026）。2026 年性別圖像。https://gec.ey.gov.tw/Page/8996A23EDB9871BE（檢索日期：2026/12/31）
 
-行政院性別平等會（2025）。114 年行政院所屬機關推動性別平等業務輔導考核及獎勵計畫評審項目衡量標準表。https://gec.ey.gov.tw/File/7AF8D26499282BF3?A=C
+行政院性別平等會（2025）。114 年行政院所屬機關推動性別平等業務輔導考核及獎勵計畫評審項目衡量標準表。https://gec.ey.gov.tw/File/7AF8D26499282BF3?A=C（檢索日期：2026/12/31）
 
-勞動部（2026，2 月 26 日）。我國 115 年同酬日為 2 月 28 日。https://www.mol.gov.tw/1607/1632/1633/88294
+勞動部（2026，2 月 26 日）。我國 115 年同酬日為 2 月 28 日。https://www.mol.gov.tw/1607/1632/1633/88294（檢索日期：2026/12/31）
 
-審計部（2025）。113 年度中央政府總決算審核報告：拾肆、政府員額管理及人力運用情形。https://auditreport.audit.gov.tw/ServerFile/Get/63892683162692144367210cce82e74531a43524f2aeecf889
+審計部（2025）。113 年度中央政府總決算審核報告：拾肆、政府員額管理及人力運用情形。https://auditreport.audit.gov.tw/ServerFile/Get/63892683162692144367210cce82e74531a43524f2aeecf889（檢索日期：2026/12/31）
 
-劉宜姈（2025）。中央政府聘用及約僱人力運用情形之探討。立法院預算中心。https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56067&pid=252973
+劉宜姈（2025）。中央政府聘用及約僱人力運用情形之探討。立法院預算中心。https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56067&pid=252973（檢索日期：2026/12/31）
 
-銓敘部（2025）。2024 年公務人員性別圖像。https://ws.mocs.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZS9tYW5hZ2VyL0ZpbGVVcGxvYWQvMTE0NC00NzQ1L0RvY3VtZW50cy8yMDI05bm05YWs5YuZ5Lq65ZOh5oCn5Yil5ZyW5YOPLnBkZg%3D%3D&n=MjAyNOW5tOWFrOWLmeS6uuWToeaAp%2BWIpeWcluWDjy5wZGY%3D
+銓敘部（2025）。2024 年公務人員性別圖像。https://ws.mocs.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZS9tYW5hZ2VyL0ZpbGVVcGxvYWQvMTE0NC00NzQ1L0RvY3VtZW50cy8yMDI05bm05YWs5YuZ5Lq65ZOh5oCn5Yil5ZyW5YOPLnBkZg%3D%3D&n=MjAyNOW5tOWFrOWLmeS6uuWToeaAp%2BWIpeWcluWDjy5wZGY%3D（檢索日期：2026/12/31）
 
-## 外文文獻
+### 外文文獻
 
-Andrews, R. (2025). Social equity in municipally owned corporations: Do women in the boardroom make a difference to the gender pay gap? *Public Administration*, *103*(4), 979–991. https://doi.org/10.1111/padm.13045
+Andrews, R. (2025). Social equity in municipally owned corporations: Do women in the boardroom make a difference to the gender pay gap? *Public Administration*, *103*(4), 979–991. https://doi.org/10.1111/padm.13045（檢索日期：2026/12/31）
 
-CFDT Fonctions publiques. (2025, January 13). Vers une égalité effective : l'index de l'égalité professionnelle dans la fonction publique. https://uffa.cfdt.fr/sinformer/egalite-professionnelle/vers-une-egalite-effective-lindex-de-legalite-professionnelle-dans-la-fonction-publique
+CFDT Fonctions publiques. (2025, January 13). Vers une égalité effective : l'index de l'égalité professionnelle dans la fonction publique. https://uffa.cfdt.fr/sinformer/egalite-professionnelle/vers-une-egalite-effective-lindex-de-legalite-professionnelle-dans-la-fonction-publique（檢索日期：2026/12/31）
 
-Direction générale de l'administration et de la fonction publique. (2026, December 30). Publication 2026 des index de l'égalité professionnelle des employeurs publics (données 2025). https://www.fonction-publique.gouv.fr/toutes-les-actualites/publication-2026-des-index-de-legalite-professionnelle-des-employeurs-publics-donnees-2025
+Direction générale de l'administration et de la fonction publique. (2026, December 30). Publication 2026 des index de l'égalité professionnelle des employeurs publics (données 2025). https://www.fonction-publique.gouv.fr/toutes-les-actualites/publication-2026-des-index-de-legalite-professionnelle-des-employeurs-publics-donnees-2025（檢索日期：2026/12/31）
 
 Légifrance. (2023). Article L132-9-3, Code général de la fonction publique (version en vigueur depuis le 21 juillet 2023; loi n° 2023-623 du 19 juillet 2023). https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047863443（檢索日期：2026/12/31）
 
-Légifrance. (2024a). Décret n° 2024-801 du 13 juillet 2024 relatif à la mesure et à la réduction des écarts de rémunération entre les femmes et les hommes dans la fonction publique territoriale. https://www.legifrance.gouv.fr/loda/id/JORFTEXT000049964141/
+Légifrance. (2024a). Décret n° 2024-801 du 13 juillet 2024 relatif à la mesure et à la réduction des écarts de rémunération entre les femmes et les hommes dans la fonction publique territoriale. https://www.legifrance.gouv.fr/loda/id/JORFTEXT000049964141/（檢索日期：2026/12/31）
 
-Légifrance. (2024b). Décret n° 2024-948 du 21 octobre 2024 relatif à la mesure et à la réduction des écarts de rémunération entre les femmes et les hommes dans la fonction publique hospitalière. https://www.legifrance.gouv.fr/loda/id/JORFTEXT000050389318/
+Légifrance. (2024b). Décret n° 2024-948 du 21 octobre 2024 relatif à la mesure et à la réduction des écarts de rémunération entre les femmes et les hommes dans la fonction publique hospitalière. https://www.legifrance.gouv.fr/loda/id/JORFTEXT000050389318/（檢索日期：2026/12/31）
 
-OECD. (2026). *Measuring and monitoring gender pay gaps in public administrations*. https://doi.org/10.1787/b0b171d8-en
+OECD. (2026). *Measuring and monitoring gender pay gaps in public administrations*. https://doi.org/10.1787/b0b171d8-en（檢索日期：2026/12/31）
