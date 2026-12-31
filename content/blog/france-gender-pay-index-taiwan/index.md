@@ -113,7 +113,7 @@ Direction générale de l'administration et de la fonction publique. (2026, Dece
 
 Légifrance. (2023a). Article L132-9-3, Code général de la fonction publique (version en vigueur depuis le 21 juillet 2023; loi n° 2023-623 du 19 juillet 2023). https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047863443（檢索日期：2026/12/31）
 
-Légifrance. (2023b). Article L132-9-5, Code général de la fonction publique. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047863443（檢索日期：2026/12/31）
+Légifrance. (2023b). Article L132-9-5, Code général de la fonction publique. https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047863452（檢索日期：2026/12/31）
 
 Légifrance. (2023c). Décret n° 2023-1136 du 5 décembre 2023 relatif à la mesure et à la réduction des écarts de rémunération entre les femmes et les hommes dans la fonction publique de l'État. https://www.legifrance.gouv.fr/loda/id/JORFTEXT000048543036（檢索日期：2026/12/31）
 
