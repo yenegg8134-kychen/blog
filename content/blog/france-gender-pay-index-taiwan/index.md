@@ -10,6 +10,7 @@ image:
 ---
 
 *從法國各機關公布，看臺灣薪資待遇性別統計的下一步*
+
 法國行政與公務員總局（Direction générale de l'administration et de la fonction publique, DGAFP）於 2026 年公布各公共雇主以 2025 年資料計算的職業平等指數（index de l'égalité professionnelle），已傳送結果者中，中央部會平均 88.5 分，國家行政型公共機構平均 84 分，地方自治團體與其公共機構約 87 分，公立醫療與社會醫療機構約 80 分（Direction générale de l'administration et de la fonction publique, 2026）。分數高低並非本文關切的重點，公布方式則是：每一個雇主各自公布，讀者查得到自己機關的那一筆，差距便有了具體的歸屬。
 
 ## 一、法國的公布義務，落在每一個雇主身上
